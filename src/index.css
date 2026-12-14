@@ -289,7 +289,7 @@ h3 {
 }
 
 .hero-eyebrow {
-  margin-bottom: 0;
+  margin-bottom: 18px;
 }
 
 .hero-title {
@@ -304,7 +304,7 @@ h3 {
 
 .hero-sub {
   max-width: 540px;
-  margin-top: 0;
+  margin-top: 22px;
   font-family: var(--font-sans);
   font-size: 19px;
   line-height: 1.55;
@@ -315,11 +315,11 @@ h3 {
   display: flex;
   gap: 12px;
   align-items: center;
-  margin-top: 0;
+  margin-top: 36px;
 }
 
 .hero-stack {
-  margin-top: 0;
+  margin-top: 28px;
   font-family: var(--font-mono);
   font-size: 12px;
   letter-spacing: 0.2px;
