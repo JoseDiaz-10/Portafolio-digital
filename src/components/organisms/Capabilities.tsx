@@ -1,60 +1,34 @@
-import { capabilities, education, languages } from "../../data/portfolio";
-import { Reveal } from "../atoms/Reveal";
+import { capabilities } from "../../data/portfolio";
 
 export function Capabilities() {
   return (
-    <section className="skills-section" id="habilidades">
-      <div className="site-shell">
-        <Reveal>
-          <div className="skills-head">
-            <div>
-              <span className="eyebrow">
-                <span className="eyebrow-index">03</span> Herramientas
-              </span>
-              <h2 className="section-title">
-                Curioso por <em>naturaleza</em>
-              </h2>
-            </div>
-            <p className="skills-intro">
-              Herramientas que uso para pensar, construir y pulir experiencias
-              digitales de principio a fin.
-            </p>
+    <section id="habilidades" className="capabilities">
+      <div className="container">
+        <div className="capabilities-head">
+          <div>
+            <p className="eyebrow">// 03 — habilidades</p>
+            <h2 className="capabilities-title">Herramientas y forma de trabajo</h2>
           </div>
-        </Reveal>
-
-        <div className="skill-groups">
-          {capabilities.map((group, index) => (
-            <Reveal key={group.area} delay={index * 70}>
-              <div className="skill-group">
-                <h3>{group.area}</h3>
-                <ul className="skill-pills">
-                  {group.items.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
-              </div>
-            </Reveal>
-          ))}
-          <Reveal delay={capabilities.length * 70}>
-            <div className="skill-group">
-              <h3>Idiomas</h3>
-              <ul className="skill-pills">
-                {languages.map((language) => (
-                  <li key={language}>{language}</li>
-                ))}
-              </ul>
-            </div>
-          </Reveal>
+          <p className="eyebrow">stack actual</p>
         </div>
 
-        {education.map((entry) => (
-          <Reveal key={entry.title}>
-            <div className="education-row">
-              <strong>{entry.title}</strong>
-              <span>{entry.detail}</span>
+        <div className="capabilities-table">
+          {capabilities.map((group, index) => (
+            <div key={group.area} className="cap-row">
+              <div className="cap-label">
+                <span className="cap-index">{String(index + 1).padStart(2, "0")}</span>
+                <span className="cap-area">{group.area}</span>
+              </div>
+              <div className="cap-chips">
+                {group.items.map((item) => (
+                  <span key={item} className="chip">
+                    {item}
+                  </span>
+                ))}
+              </div>
             </div>
-          </Reveal>
-        ))}
+          ))}
+        </div>
       </div>
     </section>
   );

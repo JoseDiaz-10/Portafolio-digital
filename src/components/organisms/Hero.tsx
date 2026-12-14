@@ -1,131 +1,83 @@
 import { profile } from "../../data/portfolio";
-import { Marquee } from "../atoms/Marquee";
 
-const navItems = [
-  { label: "Proyectos", href: "#trabajo" },
-  { label: "Sobre mí", href: "#sobre-mi" },
-  { label: "Habilidades", href: "#habilidades" },
-];
-
-const marqueeItems = [
-  "React",
-  "TypeScript",
-  "JavaScript",
-  "Tailwind CSS",
-  "Node.js",
-  "SQL",
-  "Interfaces adaptables",
-  "Atención al detalle",
-];
+const SvgIcon = ({ name, size = 16, color = "currentColor" }: { name: string; size?: number; color?: string }) => {
+  const icons: Record<string, string> = {
+    "arrow-down": `<path d="M12 19V5l7 7-7 7" stroke="${color}" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+    mail: `<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="${color}" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><polyline points="22,6 12,13 2,6" stroke="${color}" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+    "arrow-up-right": `<path d="M17 15l-5-5m0 0l5 5M12 3v12m6-6H6" stroke="${color}" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+    check: `<polyline points="20 6 9 17 4 12" stroke="${color}" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+    "square-terminal": `<path d="M14 2h6a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" stroke="${color}" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><polyline points="2 10 22 10" stroke="${color}" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><polyline points="12 2 12 22" stroke="${color}" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+  };
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" dangerouslySetInnerHTML={{ __html: icons[name] || "" }} aria-hidden="true" />
+  );
+};
 
 export function Hero() {
-  const initials = `${profile.firstName[0]}${profile.lastName[0]}`.toUpperCase();
+  const { email } = profile;
 
   return (
     <header className="hero" id="inicio">
-      <nav className="site-nav" aria-label="Navegación principal">
-        <div className="site-nav-inner">
-          <a className="brand" href="#inicio" aria-label={`${profile.shortName}, inicio`}>
-            <span className="brand-mark" aria-hidden="true">{initials}</span>
-            <span>{profile.shortName}</span>
-          </a>
-          <ul className="nav-links">
-            {navItems.map((item) => (
-              <li key={item.href}>
-                <a className="nav-link" href={item.href}>
-                  {item.label}
-                </a>
-              </li>
-            ))}
-            <li>
-              <a className="nav-contact" href="#contacto">
-                Contacto
-                <span className="arrow" aria-hidden="true">↗</span>
-              </a>
-            </li>
-          </ul>
-        </div>
-      </nav>
-
-      <div className="site-shell hero-inner">
-        <div className="hero-kicker">
-          <span className="status">
-            <span className="status-dot" aria-hidden="true" />
-            Disponible para proyectos
-          </span>
-          <span className="hero-kicker-meta">
-            {profile.location} — Portafolio {new Date().getFullYear()}
-          </span>
-        </div>
-
-        <div className="hero-title-wrap">
-          <h1 className="hero-title">
-            <span className="hero-title-line">{profile.firstName}</span>
-            <span className="hero-title-line hero-title-line--outline">
-              {profile.lastName}
-              <em className="hero-title-star" aria-hidden="true">✳</em>
-            </span>
-          </h1>
-
-          <div className="badge-spin" aria-hidden="true">
-            <svg className="badge-spin-ring" viewBox="0 0 120 120">
-              <defs>
-                <path
-                  id="badge-circle"
-                  d="M 60,60 m -44,0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0"
-                />
-              </defs>
-              <text>
-                <textPath href="#badge-circle">
-                  código con intención · código con intención ·
-                </textPath>
-              </text>
-            </svg>
-            <span className="badge-spin-core">✳</span>
+      <div className="hero-grid">
+        <div className="hero-copy">
+          <p className="eyebrow hero-eyebrow">
+            <span className="dot"></span> // desarrollador frontend · disponible para proyectos
+          </p>
+          <h1 className="hero-title">Interfaces claras,
+código con intención.</h1>
+          <p className="hero-sub">{profile.intro}</p>
+          <div className="hero-actions">
+            <a className="btn btn-accent" href="#trabajo">
+              Ver proyectos <SvgIcon name="arrow-down" size={16} color="var(--accent-contrast)" />
+            </a>
+            <a className="btn btn-outline" href={`mailto:${email}`}>
+              Hablemos <SvgIcon name="mail" size={16} color="currentColor" />
+            </a>
           </div>
+          <p className="hero-stack mono">
+            react · typescript · tailwind css · node.js · sql
+          </p>
         </div>
 
-        <div className="hero-bottom">
-          <div className="hero-copy">
-            <p className="hero-role">{profile.role}</p>
-            <p className="hero-description">{profile.intro}</p>
-            <div className="hero-actions">
-              <a className="btn btn-primary" href="#trabajo">
-                Ver proyectos
-                <span className="arrow" aria-hidden="true">↗</span>
-              </a>
-              <a className="btn btn-quiet" href={`mailto:${profile.email}`}>
-                Hablemos
-              </a>
+        <div className="hero-visual">
+          <div className="hero-glow" aria-hidden="true" />
+          <div className="terminal">
+            <div className="term-bar">
+              <div className="term-path">
+                <SvgIcon name="square-terminal" size={14} color="var(--text-muted)" />
+                <span>~/jose · perfil.ts</span>
+              </div>
+              <span className="term-lang">typescript</span>
+            </div>
+            <div className="term-body">
+              <div className="code-row code-prompt">
+                <span className="accent-text">$</span><span className="txt">cat perfil.ts</span>
+              </div>
+              <div className="code-row">
+                <span className="kw">const</span><span className="fn">jose</span><span className="txt">{": Dev = {"}</span>
+              </div>
+              <div className="code-row indented">
+                <span className="fn">nombre:</span><span className="str">"Jose Sánchez",</span>
+              </div>
+              <div className="code-row indented">
+                <span className="fn">rol:</span><span className="str">"Frontend Developer",</span>
+              </div>
+              <div className="code-row indented">
+                <span className="fn">stack:</span><span className="str">["React", "TypeScript"],</span>
+              </div>
+              <div className="code-row indented">
+                <span className="fn">enfoque:</span><span className="str">"código con intención",</span>
+              </div>
+              <div className="code-row"><span className="txt">{"};"}</span></div>
+              <div className="code-row code-output">
+                <SvgIcon name="check" size={15} color="var(--accent)" />
+                <span className="accent-text">4 proyectos en producción</span>
+              </div>
+              <p className="code-note">// abierto a roles y proyectos freelance</p>
             </div>
           </div>
-
-          <dl className="hero-card">
-            <div className="hero-card-head">
-              <span>Ficha rápida</span>
-              <span className="hero-card-stamp">✳ activo</span>
-            </div>
-            <div className="hero-card-row">
-              <dt>Rol</dt>
-              <dd className="hero-card-accent">{profile.role}</dd>
-            </div>
-            <div className="hero-card-row">
-              <dt>Base</dt>
-              <dd>{profile.location}</dd>
-            </div>
-            <div className="hero-card-row">
-              <dt>Enfoque</dt>
-              <dd>Interfaces claras, adaptables y reutilizables</dd>
-            </div>
-            <div className="hero-card-row">
-              <dt>Contacto</dt>
-              <dd>{profile.email}</dd>
-            </div>
-          </dl>
         </div>
       </div>
-
-      <Marquee items={marqueeItems} />
     </header>
   );
 }
