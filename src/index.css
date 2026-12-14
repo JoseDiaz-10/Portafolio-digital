@@ -165,7 +165,6 @@ h3 {
   padding-block: 112px 112px;
 }
 
-/* ---------- navegación ---------- */
 .site-nav {
   position: fixed;
   z-index: 50;
@@ -815,7 +814,6 @@ h3 {
   color: var(--text-muted);
 }
 
-/* ---------- responsive ---------- */
 @media (max-width: 1080px) {
   .hero-grid {
     grid-template-columns: 1fr;
