@@ -1,7 +1,7 @@
 import { profile } from "../../data/portfolio";
 
 export function Contact() {
-  const { email, phone, socials } = profile;
+  const { email, socials } = profile;
   const github = socials.find((s) => s.label === "GitHub")?.url ?? "#";
 
   return (
@@ -26,10 +26,6 @@ export function Contact() {
               <div className="pane-field">
                 <span className="pane-label">email</span>
                 <span className="pane-value">{email}</span>
-              </div>
-              <div className="pane-field">
-                <span className="pane-label">teléfono</span>
-                <span className="pane-value">{phone}</span>
               </div>
               <div className="pane-field">
                 <span className="pane-label">github</span>

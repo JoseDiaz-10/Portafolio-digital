@@ -87,12 +87,23 @@ h3 {
   font-family: var(--font-sans);
 }
 
-.kw { color: var(--kw); }
-.fn { color: var(--fn); }
-.str { color: var(--str); }
-.txt { color: var(--text); }
-.accent-text { color: var(--accent); }
+.kw {
+  color: var(--kw);
+}
+.fn {
+  color: var(--fn);
+}
+.str {
+  color: var(--str);
+}
+.txt {
+  color: var(--text);
+}
+.accent-text {
+  color: var(--accent);
+}
 
+/* ---------- utilidades ---------- */
 .eyebrow {
   display: inline-flex;
   align-items: center;
@@ -121,10 +132,9 @@ h3 {
   font-family: var(--font-sans);
   font-size: 15px;
   font-weight: 600;
-  color: var(--accent-contrast);
   border: 1px solid transparent;
   cursor: pointer;
-  transition: transform 240ms var(--ease), background-color 240ms var(--ease);
+  transition: transform 240ms var(--ease), background-color 240ms var(--ease), border-color 240ms var(--ease), color 240ms var(--ease);
 }
 
 .btn:hover {
@@ -133,6 +143,11 @@ h3 {
 
 .btn-accent {
   background: var(--accent);
+  color: var(--accent-contrast);
+}
+
+.btn-accent:hover {
+  background: #52d88a;
 }
 
 .btn-outline {
@@ -144,12 +159,6 @@ h3 {
 .btn-outline:hover {
   border-color: var(--accent);
   color: var(--accent);
-}
-
-.arrow {
-  font-family: var(--font-mono);
-  font-size: 16px;
-  font-weight: 600;
 }
 
 .section {
@@ -164,6 +173,14 @@ h3 {
   right: 0;
   height: 80px;
   border-bottom: 1px solid var(--border);
+  background: color-mix(in srgb, var(--bg) 85%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: transform 320ms var(--ease);
+}
+
+.site-nav.hidden {
+  transform: translateY(-102%);
 }
 
 .site-nav-inner {
@@ -241,6 +258,17 @@ h3 {
   color: var(--accent-contrast);
 }
 
+.nav-cta:hover {
+  background: #52d88a;
+}
+
+.arrow {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* ---------- hero ---------- */
 .hero {
   position: relative;
   padding: 96px 120px 112px;
@@ -260,7 +288,7 @@ h3 {
 }
 
 .hero-eyebrow {
-  margin-bottom: 0;
+  margin-bottom: 18px;
 }
 
 .hero-title {
@@ -275,7 +303,7 @@ h3 {
 
 .hero-sub {
   max-width: 540px;
-  margin-top: 0;
+  margin-top: 22px;
   font-family: var(--font-sans);
   font-size: 19px;
   line-height: 1.55;
@@ -286,11 +314,11 @@ h3 {
   display: flex;
   gap: 12px;
   align-items: center;
-  margin-top: 0;
+  margin-top: 36px;
 }
 
 .hero-stack {
-  margin-top: 0;
+  margin-top: 28px;
   font-family: var(--font-mono);
   font-size: 12px;
   letter-spacing: 0.2px;
@@ -379,16 +407,13 @@ h3 {
   padding-bottom: 4px;
 }
 
-.code-output .accent-text {
-  font-weight: 500;
-}
-
 .code-note {
   font-family: var(--font-mono);
   font-size: 12px;
   color: var(--text-muted);
 }
 
+/* ---------- proyectos ---------- */
 .projects {
   padding-top: 40px;
 }
@@ -465,6 +490,7 @@ h3 {
   color: var(--text-muted);
 }
 
+/* ---------- experiencia ---------- */
 .experience {
   background: var(--surface);
   border-top: 1px solid var(--border);
@@ -564,6 +590,7 @@ h3 {
   color: var(--text-muted);
 }
 
+/* ---------- habilidades ---------- */
 .capabilities {
   padding-top: 112px;
 }
@@ -637,6 +664,7 @@ h3 {
   color: var(--text);
 }
 
+/* ---------- contacto ---------- */
 .contact {
   padding: 48px 120px 96px;
 }
@@ -751,8 +779,14 @@ h3 {
   color: var(--accent-contrast);
   width: 100%;
   margin-top: 8px;
+  text-decoration: none;
 }
 
+.pane-cta:hover {
+  background: #52d88a;
+}
+
+/* ---------- footer ---------- */
 .footer {
   padding-block: 28px;
   border-top: 1px solid var(--border);

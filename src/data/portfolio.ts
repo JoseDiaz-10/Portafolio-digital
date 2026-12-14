@@ -29,7 +29,6 @@ export const profile = {
     "Creo interfaces web funcionales, intuitivas y adaptables con React y TypeScript. Uso la inteligencia artificial como apoyo para investigar y mejorar soluciones, sin soltar el criterio técnico ni la atención a las personas usuarias.",
   location: "Zulia, Venezuela",
   email: "josediaz.dev10@gmail.com",
-  phone: "+58 412 099 8878",
   socials: [
     { label: "GitHub", url: "https://github.com/JoseDiaz-10" },
   ],

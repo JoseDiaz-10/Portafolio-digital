@@ -1,3 +1,4 @@
+import { Nav } from "./components/organisms/Nav";
 import { Hero } from "./components/organisms/Hero";
 import { Projects } from "./components/organisms/Projects";
 import { Experience } from "./components/organisms/Experience";
@@ -8,6 +9,7 @@ import { Footer } from "./components/organisms/Footer";
 function App() {
   return (
     <>
+      <Nav />
       <Hero />
       <main>
         <Projects />

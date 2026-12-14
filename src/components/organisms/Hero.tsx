@@ -1,51 +1,23 @@
 import { profile } from "../../data/portfolio";
 
-const icon = (name: string, size = 16, color = "currentColor") => {
+const SvgIcon = ({ name, size = 16, color = "currentColor" }: { name: string; size?: number; color?: string }) => {
   const icons: Record<string, string> = {
     "arrow-down": `<path d="M12 19V5l7 7-7 7" stroke="${color}" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
-    "mail": `<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="${color}" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><polyline points="22,6 12,13 2,6" stroke="${color}" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+    mail: `<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" stroke="${color}" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><polyline points="22,6 12,13 2,6" stroke="${color}" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
     "arrow-up-right": `<path d="M17 15l-5-5m0 0l5 5M12 3v12m6-6H6" stroke="${color}" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
     check: `<polyline points="20 6 9 17 4 12" stroke="${color}" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
     "square-terminal": `<path d="M14 2h6a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2z" stroke="${color}" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><polyline points="2 10 22 10" stroke="${color}" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><polyline points="12 2 12 22" stroke="${color}" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
   };
   return (
-    <svg
-      width={size}
-      height={size}
-      viewBox="0 0 24 24"
-      dangerouslySetInnerHTML={{ __html: icons[name] || "" }}
-      aria-hidden="true"
-    />
+    <svg width={size} height={size} viewBox="0 0 24 24" dangerouslySetInnerHTML={{ __html: icons[name] || "" }} aria-hidden="true" />
   );
 };
-
-const SvgIcon = ({ name, size = 16, color = "currentColor" }: { name: string; size?: number; color?: string }) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" dangerouslySetInnerHTML={{ __html: icon(name, size, color) }} aria-hidden="true" />
-);
 
 export function Hero() {
   const { email } = profile;
 
   return (
     <header className="hero" id="inicio">
-      <nav className="site-nav">
-        <div className="site-nav-inner container">
-          <div className="nav-brand">
-            <SvgIcon name="square-terminal" size={14} color="var(--accent)" />
-            <span className="nav-brand-prompt">$</span>{" "}
-            <span>jose.sánchez</span>
-          </div>
-          <div className="nav-links">
-            <a className="nav-link" href="#trabajo">Proyectos</a>
-            <a className="nav-link" href="#experiencia">Experiencia</a>
-            <a className="nav-link" href="#habilidades">Habilidades</a>
-          </div>
-          <a className="nav-cta" href={`mailto:${email}`}>
-            Hablemos <SvgIcon name="arrow-up-right" size={16} color="var(--accent-contrast)" />
-          </a>
-        </div>
-      </nav>
-
       <div className="hero-grid">
         <div className="hero-copy">
           <p className="eyebrow hero-eyebrow">

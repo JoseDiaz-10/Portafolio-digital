@@ -17,7 +17,7 @@ export function Experience() {
             <div key={entry.role} className="experience-pane">
               <div className="experience-top">
                 <span className="experience-period">
-                  {entry.period ?? entry.company === "Independiente" ? "freelance" : "independiente"}
+                  {entry.period ?? "independiente"}
                 </span>
                 <span className="experience-tag">{entry.company}</span>
               </div>
