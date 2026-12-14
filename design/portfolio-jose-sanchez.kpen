@@ -1,0 +1,1894 @@
+{
+  "kpen": 1,
+  "title": "portfolio-jose-sanchez",
+  "themes": {
+    "mode": [
+      "light",
+      "dark"
+    ]
+  },
+  "variables": {
+    "color.bg": {
+      "type": "color",
+      "value": "#F7F4EE",
+      "when": [
+        {
+          "theme": {
+            "mode": "dark"
+          },
+          "value": "#100E0C"
+        }
+      ]
+    },
+    "color.surface": {
+      "type": "color",
+      "value": "#FFFFFF",
+      "when": [
+        {
+          "theme": {
+            "mode": "dark"
+          },
+          "value": "#1A1714"
+        }
+      ]
+    },
+    "color.surface-alt": {
+      "type": "color",
+      "value": "#EEE8DD",
+      "when": [
+        {
+          "theme": {
+            "mode": "dark"
+          },
+          "value": "#231F1B"
+        }
+      ]
+    },
+    "color.text": {
+      "type": "color",
+      "value": "#191613",
+      "when": [
+        {
+          "theme": {
+            "mode": "dark"
+          },
+          "value": "#EEE7DA"
+        }
+      ]
+    },
+    "color.text-muted": {
+      "type": "color",
+      "value": "#665F56",
+      "when": [
+        {
+          "theme": {
+            "mode": "dark"
+          },
+          "value": "#A59B8D"
+        }
+      ]
+    },
+    "color.accent": {
+      "type": "color",
+      "value": "#7D5D33",
+      "when": [
+        {
+          "theme": {
+            "mode": "dark"
+          },
+          "value": "#CDAA70"
+        }
+      ]
+    },
+    "color.accent-soft": {
+      "type": "color",
+      "value": "#F3ECE1",
+      "when": [
+        {
+          "theme": {
+            "mode": "dark"
+          },
+          "value": "#2E2518"
+        }
+      ]
+    },
+    "color.accent-contrast": {
+      "type": "color",
+      "value": "#FFFFFF",
+      "when": [
+        {
+          "theme": {
+            "mode": "dark"
+          },
+          "value": "#100E0C"
+        }
+      ]
+    },
+    "color.border": {
+      "type": "color",
+      "value": "#DCD4C6",
+      "when": [
+        {
+          "theme": {
+            "mode": "dark"
+          },
+          "value": "#352F28"
+        }
+      ]
+    },
+    "type.display": {
+      "type": "number",
+      "value": 112
+    },
+    "type.h1": {
+      "type": "number",
+      "value": 72
+    },
+    "type.h2": {
+      "type": "number",
+      "value": 48
+    },
+    "type.h3": {
+      "type": "number",
+      "value": 28
+    },
+    "type.lead": {
+      "type": "number",
+      "value": 19
+    },
+    "type.body": {
+      "type": "number",
+      "value": 16
+    },
+    "type.small": {
+      "type": "number",
+      "value": 14
+    },
+    "type.label": {
+      "type": "number",
+      "value": 12
+    },
+    "radius.sm": {
+      "type": "number",
+      "value": 0
+    },
+    "radius.md": {
+      "type": "number",
+      "value": 0
+    },
+    "radius.lg": {
+      "type": "number",
+      "value": 0
+    },
+    "radius.button": {
+      "type": "number",
+      "value": 0
+    },
+    "space.2xs": {
+      "type": "number",
+      "value": 4
+    },
+    "space.xs": {
+      "type": "number",
+      "value": 8
+    },
+    "space.sm": {
+      "type": "number",
+      "value": 12
+    },
+    "space.md": {
+      "type": "number",
+      "value": 16
+    },
+    "space.lg": {
+      "type": "number",
+      "value": 24
+    },
+    "space.xl": {
+      "type": "number",
+      "value": 32
+    },
+    "space.2xl": {
+      "type": "number",
+      "value": 48
+    },
+    "space.3xl": {
+      "type": "number",
+      "value": 64
+    },
+    "space.4xl": {
+      "type": "number",
+      "value": 96
+    },
+    "space.5xl": {
+      "type": "number",
+      "value": 128
+    },
+    "space.section": {
+      "type": "number",
+      "value": 160
+    }
+  },
+  "children": [
+    {
+      "id": "home",
+      "type": "frame",
+      "name": "Portafolio · desktop",
+      "clip": true,
+      "fill": "$color.bg",
+      "height": "hug",
+      "layout": "column",
+      "width": 1440,
+      "x": 0,
+      "y": 0,
+      "children": [
+        {
+          "id": "nav",
+          "type": "frame",
+          "name": "Navegación",
+          "alignItems": "center",
+          "justifyContent": "space-between",
+          "layout": "row",
+          "padding": [
+            32,
+            80
+          ],
+          "stroke": {
+            "color": "$color.border",
+            "width": [
+              0,
+              0,
+              1,
+              0
+            ]
+          },
+          "width": "fill",
+          "children": [
+            {
+              "id": "nav-brand",
+              "type": "frame",
+              "alignItems": "baseline",
+              "gap": 12,
+              "layout": "row",
+              "children": [
+                {
+                  "id": "nav-name",
+                  "type": "text",
+                  "color": "$color.text",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 24,
+                  "fontWeight": 500,
+                  "text": "José Sánchez"
+                },
+                {
+                  "id": "nav-ref",
+                  "type": "text",
+                  "color": "$color.text-muted",
+                  "fontFamily": "IBM Plex Mono",
+                  "fontSize": 12,
+                  "text": "REF. 2026"
+                }
+              ]
+            },
+            {
+              "id": "nav-links",
+              "type": "frame",
+              "alignItems": "center",
+              "gap": 40,
+              "layout": "row",
+              "children": [
+                {
+                  "id": "nav-link-1",
+                  "type": "text",
+                  "color": "$color.text-muted",
+                  "fontFamily": "Jost",
+                  "fontSize": "$type.label",
+                  "fontWeight": 500,
+                  "letterSpacing": 2.4,
+                  "text": "PROYECTOS"
+                },
+                {
+                  "id": "nav-link-2",
+                  "type": "text",
+                  "color": "$color.text-muted",
+                  "fontFamily": "Jost",
+                  "fontSize": "$type.label",
+                  "fontWeight": 500,
+                  "letterSpacing": 2.4,
+                  "text": "SOBRE MÍ"
+                },
+                {
+                  "id": "nav-link-3",
+                  "type": "text",
+                  "color": "$color.text-muted",
+                  "fontFamily": "Jost",
+                  "fontSize": "$type.label",
+                  "fontWeight": 500,
+                  "letterSpacing": 2.4,
+                  "text": "HABILIDADES"
+                },
+                {
+                  "id": "nav-cta",
+                  "type": "frame",
+                  "alignItems": "center",
+                  "fill": "$color.text",
+                  "gap": 10,
+                  "layout": "row",
+                  "padding": [
+                    14,
+                    28
+                  ],
+                  "children": [
+                    {
+                      "id": "nav-cta-label",
+                      "type": "text",
+                      "color": "$color.bg",
+                      "fontFamily": "Jost",
+                      "fontSize": "$type.label",
+                      "fontWeight": 500,
+                      "letterSpacing": 2.4,
+                      "text": "CONTACTO"
+                    },
+                    {
+                      "id": "nav-cta-icon",
+                      "type": "icon",
+                      "color": "$color.bg",
+                      "icon": "arrow-up-right",
+                      "size": 14
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hero",
+          "type": "frame",
+          "name": "Hero",
+          "alignItems": "center",
+          "gap": 48,
+          "layout": "column",
+          "padding": [
+            88,
+            80,
+            88,
+            80
+          ],
+          "width": "fill",
+          "children": [
+            {
+              "id": "hero-label",
+              "type": "text",
+              "color": "$color.accent",
+              "fontFamily": "Jost",
+              "fontSize": "$type.label",
+              "fontWeight": 500,
+              "letterSpacing": 2.4,
+              "text": "PORTAFOLIO · N° 01 — ZULIA, VENEZUELA"
+            },
+            {
+              "id": "hero-rule",
+              "type": "rect",
+              "fill": "$color.accent",
+              "height": 1,
+              "width": 48
+            },
+            {
+              "id": "hero-title",
+              "type": "text",
+              "color": "$color.text",
+              "fontFamily": "Cormorant Garamond",
+              "fontSize": 160,
+              "fontWeight": 400,
+              "letterSpacing": -1.8,
+              "lineHeight": 1,
+              "text": "José Sánchez",
+              "textAlign": "center"
+            },
+            {
+              "id": "hero-italic",
+              "type": "text",
+              "color": "$color.text-muted",
+              "fontFamily": "Cormorant Garamond",
+              "fontSize": "$type.h3",
+              "fontStyle": "italic",
+              "text": "interfaces que se sienten naturales desde el primer uso",
+              "textAlign": "center",
+              "width": "fill"
+            },
+            {
+              "id": "hero-meta",
+              "type": "frame",
+              "alignItems": "start",
+              "gap": 64,
+              "layout": "row",
+              "padding": [
+                40,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "id": "hero-meta-1",
+                  "type": "frame",
+                  "gap": 8,
+                  "layout": "column",
+                  "width": 280,
+                  "children": [
+                    {
+                      "id": "hero-meta-1-label",
+                      "type": "text",
+                      "color": "$color.text-muted",
+                      "fontFamily": "Jost",
+                      "fontSize": "$type.label",
+                      "fontWeight": 500,
+                      "letterSpacing": 2.4,
+                      "text": "ROL"
+                    },
+                    {
+                      "id": "hero-meta-1-value",
+                      "type": "text",
+                      "color": "$color.text",
+                      "fontFamily": "Jost",
+                      "fontSize": "$type.body",
+                      "fontWeight": 400,
+                      "text": "Desarrollador frontend",
+                      "width": "fill"
+                    }
+                  ]
+                },
+                {
+                  "id": "hero-meta-div-1",
+                  "type": "rect",
+                  "fill": "$color.border",
+                  "height": 56,
+                  "width": 1
+                },
+                {
+                  "id": "hero-meta-2",
+                  "type": "frame",
+                  "gap": 8,
+                  "layout": "column",
+                  "width": 280,
+                  "children": [
+                    {
+                      "id": "hero-meta-2-label",
+                      "type": "text",
+                      "color": "$color.text-muted",
+                      "fontFamily": "Jost",
+                      "fontSize": "$type.label",
+                      "fontWeight": 500,
+                      "letterSpacing": 2.4,
+                      "text": "ENFOQUE"
+                    },
+                    {
+                      "id": "hero-meta-2-value",
+                      "type": "text",
+                      "color": "$color.text",
+                      "fontFamily": "Jost",
+                      "fontSize": "$type.body",
+                      "text": "React, TypeScript y atención al detalle",
+                      "width": "fill"
+                    }
+                  ]
+                },
+                {
+                  "id": "hero-meta-div-2",
+                  "type": "rect",
+                  "fill": "$color.border",
+                  "height": 56,
+                  "width": 1
+                },
+                {
+                  "id": "hero-meta-3",
+                  "type": "frame",
+                  "gap": 8,
+                  "layout": "column",
+                  "width": 280,
+                  "children": [
+                    {
+                      "id": "hero-meta-3-label",
+                      "type": "text",
+                      "color": "$color.text-muted",
+                      "fontFamily": "Jost",
+                      "fontSize": "$type.label",
+                      "fontWeight": 500,
+                      "letterSpacing": 2.4,
+                      "text": "ESTADO"
+                    },
+                    {
+                      "id": "hero-meta-3-value",
+                      "type": "text",
+                      "color": "$color.text",
+                      "fontFamily": "Jost",
+                      "fontSize": "$type.body",
+                      "text": "Disponible para proyectos",
+                      "width": "fill"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "hero-actions",
+              "type": "frame",
+              "gap": 24,
+              "layout": "row",
+              "padding": [
+                24,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "id": "hero-btn-primary",
+                  "type": "frame",
+                  "alignItems": "center",
+                  "fill": "$color.text",
+                  "gap": 12,
+                  "layout": "row",
+                  "padding": [
+                    18,
+                    40
+                  ],
+                  "children": [
+                    {
+                      "id": "hero-btn-primary-label",
+                      "type": "text",
+                      "color": "$color.bg",
+                      "fontFamily": "Jost",
+                      "fontSize": "$type.label",
+                      "fontWeight": 500,
+                      "letterSpacing": 2.4,
+                      "text": "VER PROYECTOS"
+                    },
+                    {
+                      "id": "hero-btn-primary-icon",
+                      "type": "icon",
+                      "color": "$color.bg",
+                      "icon": "arrow-down",
+                      "size": 14
+                    }
+                  ]
+                },
+                {
+                  "id": "hero-btn-quiet",
+                  "type": "frame",
+                  "alignItems": "center",
+                  "gap": 12,
+                  "layout": "row",
+                  "padding": [
+                    18,
+                    40
+                  ],
+                  "stroke": {
+                    "color": "$color.text",
+                    "width": 1
+                  },
+                  "children": [
+                    {
+                      "id": "hero-btn-quiet-label",
+                      "type": "text",
+                      "color": "$color.text",
+                      "fontFamily": "Jost",
+                      "fontSize": "$type.label",
+                      "fontWeight": 500,
+                      "letterSpacing": 2.4,
+                      "text": "ESCRIBIRME"
+                    },
+                    {
+                      "id": "hero-btn-quiet-icon",
+                      "type": "icon",
+                      "color": "$color.text",
+                      "icon": "arrow-up-right",
+                      "size": 14
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "projects",
+          "type": "frame",
+          "name": "Proyectos",
+          "width": "fill",
+          "layout": "column",
+          "padding": [
+            80,
+            80,
+            104,
+            80
+          ],
+          "gap": 48,
+          "stroke": {
+            "color": "$color.border",
+            "width": [
+              1,
+              0,
+              0,
+              0
+            ]
+          },
+          "children": [
+            {
+              "id": "projects-head",
+              "type": "frame",
+              "width": "fill",
+              "layout": "row",
+              "alignItems": "end",
+              "justifyContent": "space-between",
+              "children": [
+                {
+                  "id": "projects-head-left",
+                  "type": "frame",
+                  "layout": "column",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "id": "projects-label",
+                      "type": "text",
+                      "text": "CAPÍTULO I — TRABAJO SELECCIONADO",
+                      "fontFamily": "Jost",
+                      "fontSize": "$type.label",
+                      "fontWeight": 500,
+                      "letterSpacing": 2.4,
+                      "color": "$color.accent"
+                    },
+                    {
+                      "id": "projects-title",
+                      "type": "text",
+                      "text": "Proyectos",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": "$type.h1",
+                      "fontWeight": 400,
+                      "lineHeight": 1.05,
+                      "letterSpacing": -0.7,
+                      "color": "$color.text"
+                    }
+                  ]
+                },
+                {
+                  "id": "projects-aside",
+                  "type": "text",
+                  "text": "Cuatro piezas construidas con criterio técnico y atención a las personas que las usan.",
+                  "width": 320,
+                  "fontFamily": "Jost",
+                  "fontSize": "$type.body",
+                  "lineHeight": 1.7,
+                  "color": "$color.text-muted"
+                }
+              ]
+            },
+            {
+              "id": "projects-list",
+              "type": "frame",
+              "width": "fill",
+              "layout": "column",
+              "children": [
+                {
+                  "id": "project-1",
+                  "type": "frame",
+                  "width": "fill",
+                  "layout": "row",
+                  "alignItems": "center",
+                  "gap": 48,
+                  "padding": [
+                    40,
+                    0,
+                    40,
+                    0
+                  ],
+                  "stroke": {
+                    "color": "$color.border",
+                    "width": [
+                      1,
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "children": [
+                    {
+                      "id": "project-1-num",
+                      "type": "text",
+                      "text": "N° 01",
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": 12,
+                      "color": "$color.accent"
+                    },
+                    {
+                      "id": "project-1-body",
+                      "type": "frame",
+                      "width": "fill",
+                      "layout": "column",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "id": "project-1-title",
+                          "type": "text",
+                          "text": "Sistema de registro para comedores comunitarios",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 36,
+                          "fontWeight": 500,
+                          "lineHeight": 1.15,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "project-1-desc",
+                          "type": "text",
+                          "text": "Aplicación para apoyar el registro y la organización de información de usuarios en comedores comunitarios.",
+                          "width": 560,
+                          "fontFamily": "Jost",
+                          "fontSize": "$type.small",
+                          "lineHeight": 1.6,
+                          "color": "$color.text-muted"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "project-1-tags",
+                      "type": "frame",
+                      "layout": "column",
+                      "gap": 6,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "id": "project-1-tag-1",
+                          "type": "text",
+                          "text": "REACT",
+                          "fontFamily": "Jost",
+                          "fontSize": "$type.label",
+                          "fontWeight": 500,
+                          "letterSpacing": 2.4,
+                          "color": "$color.text-muted"
+                        },
+                        {
+                          "id": "project-1-tag-2",
+                          "type": "text",
+                          "text": "2025",
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": 12,
+                          "color": "$color.text-muted"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "project-1-arrow",
+                      "type": "icon",
+                      "icon": "arrow-up-right",
+                      "size": 24,
+                      "color": "$color.text"
+                    }
+                  ]
+                },
+                {
+                  "id": "project-2",
+                  "type": "frame",
+                  "width": "fill",
+                  "layout": "row",
+                  "alignItems": "center",
+                  "gap": 48,
+                  "padding": [
+                    40,
+                    0,
+                    40,
+                    0
+                  ],
+                  "stroke": {
+                    "color": "$color.border",
+                    "width": [
+                      1,
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "children": [
+                    {
+                      "id": "project-2-num",
+                      "type": "text",
+                      "text": "N° 02",
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": 12,
+                      "color": "$color.accent"
+                    },
+                    {
+                      "id": "project-2-body",
+                      "type": "frame",
+                      "width": "fill",
+                      "layout": "column",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "id": "project-2-title",
+                          "type": "text",
+                          "text": "Tienda de guitarras",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 36,
+                          "fontWeight": 500,
+                          "lineHeight": 1.15,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "project-2-desc",
+                          "type": "text",
+                          "text": "Tienda en línea con catálogo y carrito, construida con componentes reutilizables y estilos adaptables.",
+                          "width": 560,
+                          "fontFamily": "Jost",
+                          "fontSize": "$type.small",
+                          "lineHeight": 1.6,
+                          "color": "$color.text-muted"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "project-2-tags",
+                      "type": "frame",
+                      "layout": "column",
+                      "gap": 6,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "id": "project-2-tag-1",
+                          "type": "text",
+                          "text": "TYPESCRIPT",
+                          "fontFamily": "Jost",
+                          "fontSize": "$type.label",
+                          "fontWeight": 500,
+                          "letterSpacing": 2.4,
+                          "color": "$color.text-muted"
+                        },
+                        {
+                          "id": "project-2-tag-2",
+                          "type": "text",
+                          "text": "2025",
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": 12,
+                          "color": "$color.text-muted"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "project-2-arrow",
+                      "type": "icon",
+                      "icon": "arrow-up-right",
+                      "size": 24,
+                      "color": "$color.text"
+                    }
+                  ]
+                },
+                {
+                  "id": "project-3",
+                  "type": "frame",
+                  "width": "fill",
+                  "layout": "row",
+                  "alignItems": "center",
+                  "gap": 48,
+                  "padding": [
+                    40,
+                    0,
+                    40,
+                    0
+                  ],
+                  "stroke": {
+                    "color": "$color.border",
+                    "width": [
+                      1,
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "children": [
+                    {
+                      "id": "project-3-num",
+                      "type": "text",
+                      "text": "N° 03",
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": 12,
+                      "color": "$color.accent"
+                    },
+                    {
+                      "id": "project-3-body",
+                      "type": "frame",
+                      "width": "fill",
+                      "layout": "column",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "id": "project-3-title",
+                          "type": "text",
+                          "text": "Biblioteca de prompts",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 36,
+                          "fontWeight": 500,
+                          "lineHeight": 1.15,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "project-3-desc",
+                          "type": "text",
+                          "text": "Aplicación para guardar, organizar y reutilizar prompts de inteligencia artificial.",
+                          "width": 560,
+                          "fontFamily": "Jost",
+                          "fontSize": "$type.small",
+                          "lineHeight": 1.6,
+                          "color": "$color.text-muted"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "project-3-tags",
+                      "type": "frame",
+                      "layout": "column",
+                      "gap": 6,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "id": "project-3-tag-1",
+                          "type": "text",
+                          "text": "IA APLICADA",
+                          "fontFamily": "Jost",
+                          "fontSize": "$type.label",
+                          "fontWeight": 500,
+                          "letterSpacing": 2.4,
+                          "color": "$color.text-muted"
+                        },
+                        {
+                          "id": "project-3-tag-2",
+                          "type": "text",
+                          "text": "2024",
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": 12,
+                          "color": "$color.text-muted"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "project-3-arrow",
+                      "type": "icon",
+                      "icon": "arrow-up-right",
+                      "size": 24,
+                      "color": "$color.text"
+                    }
+                  ]
+                },
+                {
+                  "id": "project-4",
+                  "type": "frame",
+                  "width": "fill",
+                  "layout": "row",
+                  "alignItems": "center",
+                  "gap": 48,
+                  "padding": [
+                    40,
+                    0,
+                    40,
+                    0
+                  ],
+                  "stroke": {
+                    "color": "$color.border",
+                    "width": [
+                      1,
+                      0,
+                      1,
+                      0
+                    ]
+                  },
+                  "children": [
+                    {
+                      "id": "project-4-num",
+                      "type": "text",
+                      "text": "N° 04",
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": 12,
+                      "color": "$color.accent"
+                    },
+                    {
+                      "id": "project-4-body",
+                      "type": "frame",
+                      "width": "fill",
+                      "layout": "column",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "id": "project-4-title",
+                          "type": "text",
+                          "text": "Calculadora de propinas",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 36,
+                          "fontWeight": 500,
+                          "lineHeight": 1.15,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "project-4-desc",
+                          "type": "text",
+                          "text": "Calculadora de propinas y división de cuentas con interfaz clara y resultados inmediatos.",
+                          "width": 560,
+                          "fontFamily": "Jost",
+                          "fontSize": "$type.small",
+                          "lineHeight": 1.6,
+                          "color": "$color.text-muted"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "project-4-tags",
+                      "type": "frame",
+                      "layout": "column",
+                      "gap": 6,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "id": "project-4-tag-1",
+                          "type": "text",
+                          "text": "JAVASCRIPT",
+                          "fontFamily": "Jost",
+                          "fontSize": "$type.label",
+                          "fontWeight": 500,
+                          "letterSpacing": 2.4,
+                          "color": "$color.text-muted"
+                        },
+                        {
+                          "id": "project-4-tag-2",
+                          "type": "text",
+                          "text": "2024",
+                          "fontFamily": "IBM Plex Mono",
+                          "fontSize": 12,
+                          "color": "$color.text-muted"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "project-4-arrow",
+                      "type": "icon",
+                      "icon": "arrow-up-right",
+                      "size": 24,
+                      "color": "$color.text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "about",
+          "type": "frame",
+          "name": "Sobre mí",
+          "width": "fill",
+          "layout": "column",
+          "padding": [
+            120,
+            80,
+            120,
+            80
+          ],
+          "gap": 80,
+          "fill": "$color.surface-alt",
+          "children": [
+            {
+              "id": "about-head",
+              "type": "frame",
+              "width": "fill",
+              "layout": "column",
+              "gap": 24,
+              "alignItems": "center",
+              "children": [
+                {
+                  "id": "about-label",
+                  "type": "text",
+                  "text": "CAPÍTULO II — SOBRE MÍ",
+                  "fontFamily": "Jost",
+                  "fontSize": "$type.label",
+                  "fontWeight": 500,
+                  "letterSpacing": 2.4,
+                  "color": "$color.accent"
+                },
+                {
+                  "id": "about-rule",
+                  "type": "rect",
+                  "width": 48,
+                  "height": 1,
+                  "fill": "$color.accent"
+                },
+                {
+                  "id": "about-quote",
+                  "type": "text",
+                  "text": "Me gusta convertir problemas cotidianos en experiencias digitales sencillas — cada interfaz empieza con una pregunta.",
+                  "width": 760,
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": "$type.h2",
+                  "fontWeight": 400,
+                  "lineHeight": 1.2,
+                  "letterSpacing": -0.3,
+                  "color": "$color.text",
+                  "textAlign": "center"
+                }
+              ]
+            },
+            {
+              "id": "about-cols",
+              "type": "frame",
+              "width": "fill",
+              "layout": "row",
+              "gap": 96,
+              "alignItems": "start",
+              "children": [
+                {
+                  "id": "about-story",
+                  "type": "frame",
+                  "width": "fill",
+                  "layout": "column",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "id": "about-story-label",
+                      "type": "text",
+                      "text": "PERFIL",
+                      "fontFamily": "Jost",
+                      "fontSize": "$type.label",
+                      "fontWeight": 500,
+                      "letterSpacing": 2.4,
+                      "color": "$color.text-muted"
+                    },
+                    {
+                      "id": "about-story-text",
+                      "type": "text",
+                      "text": "Soy José, desarrollador frontend y estudiante de Técnico en Informática en el Zulia, Venezuela. Combino curiosidad, criterio técnico y atención al detalle para crear interfaces que se sienten naturales desde el primer uso.",
+                      "width": "fill",
+                      "fontFamily": "Jost",
+                      "fontSize": "$type.lead",
+                      "fontWeight": 300,
+                      "lineHeight": 1.6,
+                      "color": "$color.text"
+                    },
+                    {
+                      "id": "about-story-text-2",
+                      "type": "text",
+                      "text": "Uso la inteligencia artificial como apoyo para investigar y mejorar soluciones, sin soltar el criterio técnico ni la atención a las personas usuarias.",
+                      "width": "fill",
+                      "fontFamily": "Jost",
+                      "fontSize": "$type.body",
+                      "lineHeight": 1.7,
+                      "color": "$color.text-muted"
+                    },
+                    {
+                      "id": "about-sign",
+                      "type": "text",
+                      "text": "— José Sánchez",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontStyle": "italic",
+                      "fontSize": 22,
+                      "color": "$color.accent"
+                    }
+                  ]
+                },
+                {
+                  "id": "about-exp",
+                  "type": "frame",
+                  "width": "fill",
+                  "layout": "column",
+                  "gap": 0,
+                  "children": [
+                    {
+                      "id": "about-exp-label",
+                      "type": "text",
+                      "text": "TRAYECTORIA",
+                      "fontFamily": "Jost",
+                      "fontSize": "$type.label",
+                      "fontWeight": 500,
+                      "letterSpacing": 2.4,
+                      "color": "$color.text-muted"
+                    },
+                    {
+                      "id": "exp-1",
+                      "type": "frame",
+                      "width": "fill",
+                      "layout": "column",
+                      "gap": 6,
+                      "padding": [
+                        24,
+                        0,
+                        24,
+                        0
+                      ],
+                      "stroke": {
+                        "color": "$color.border",
+                        "width": [
+                          0,
+                          0,
+                          1,
+                          0
+                        ]
+                      },
+                      "children": [
+                        {
+                          "id": "exp-1-top",
+                          "type": "frame",
+                          "width": "fill",
+                          "layout": "row",
+                          "justifyContent": "space-between",
+                          "children": [
+                            {
+                              "id": "exp-1-period",
+                              "type": "text",
+                              "text": "2024 — 2025",
+                              "fontFamily": "IBM Plex Mono",
+                              "fontSize": 12,
+                              "color": "$color.accent"
+                            },
+                            {
+                              "id": "exp-1-company",
+                              "type": "text",
+                              "text": "TIEMPO COMPLETO",
+                              "fontFamily": "Jost",
+                              "fontSize": "$type.label",
+                              "fontWeight": 500,
+                              "letterSpacing": 2.4,
+                              "color": "$color.text-muted"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "exp-1-role",
+                          "type": "text",
+                          "text": "Desarrollador frontend",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": "$type.h3",
+                          "fontWeight": 500,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "exp-1-desc",
+                          "type": "text",
+                          "text": "Interfaces dinámicas con React y TypeScript, componentes reutilizables y atención al rendimiento.",
+                          "width": "fill",
+                          "fontFamily": "Jost",
+                          "fontSize": "$type.small",
+                          "lineHeight": 1.6,
+                          "color": "$color.text-muted"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "exp-2",
+                      "type": "frame",
+                      "width": "fill",
+                      "layout": "column",
+                      "gap": 6,
+                      "padding": [
+                        24,
+                        0,
+                        24,
+                        0
+                      ],
+                      "stroke": {
+                        "color": "$color.border",
+                        "width": [
+                          0,
+                          0,
+                          1,
+                          0
+                        ]
+                      },
+                      "children": [
+                        {
+                          "id": "exp-2-top",
+                          "type": "frame",
+                          "width": "fill",
+                          "layout": "row",
+                          "justifyContent": "space-between",
+                          "children": [
+                            {
+                              "id": "exp-2-period",
+                              "type": "text",
+                              "text": "POR PROYECTO",
+                              "fontFamily": "IBM Plex Mono",
+                              "fontSize": 12,
+                              "color": "$color.accent"
+                            },
+                            {
+                              "id": "exp-2-company",
+                              "type": "text",
+                              "text": "INDEPENDIENTE",
+                              "fontFamily": "Jost",
+                              "fontSize": "$type.label",
+                              "fontWeight": 500,
+                              "letterSpacing": 2.4,
+                              "color": "$color.text-muted"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "exp-2-role",
+                          "type": "text",
+                          "text": "Desarrollador freelance",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": "$type.h3",
+                          "fontWeight": 500,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "exp-2-desc",
+                          "type": "text",
+                          "text": "Aplicaciones web personalizadas según las necesidades de cada proyecto y proceso de negocio.",
+                          "width": "fill",
+                          "fontFamily": "Jost",
+                          "fontSize": "$type.small",
+                          "lineHeight": 1.6,
+                          "color": "$color.text-muted"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "exp-edu",
+                      "type": "frame",
+                      "width": "fill",
+                      "layout": "row",
+                      "justifyContent": "space-between",
+                      "alignItems": "baseline",
+                      "padding": [
+                        24,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "id": "exp-edu-title",
+                          "type": "text",
+                          "text": "Técnico en Informática",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 20,
+                          "fontWeight": 500,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "exp-edu-detail",
+                          "type": "text",
+                          "text": "EN CURSO — ÚLTIMO AÑO",
+                          "fontFamily": "Jost",
+                          "fontSize": "$type.label",
+                          "fontWeight": 500,
+                          "letterSpacing": 2.4,
+                          "color": "$color.accent"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "skills",
+          "type": "frame",
+          "name": "Habilidades",
+          "width": "fill",
+          "layout": "column",
+          "padding": [
+            120,
+            80,
+            120,
+            80
+          ],
+          "gap": 72,
+          "fill": "$color.bg",
+          "theme": {
+            "mode": "dark"
+          },
+          "children": [
+            {
+              "id": "skills-head",
+              "type": "frame",
+              "width": "fill",
+              "layout": "row",
+              "alignItems": "end",
+              "justifyContent": "space-between",
+              "children": [
+                {
+                  "id": "skills-head-left",
+                  "type": "frame",
+                  "layout": "column",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "id": "skills-label",
+                      "type": "text",
+                      "text": "CAPÍTULO III — INSTRUMENTOS",
+                      "fontFamily": "Jost",
+                      "fontSize": "$type.label",
+                      "fontWeight": 500,
+                      "letterSpacing": 2.4,
+                      "color": "$color.accent"
+                    },
+                    {
+                      "id": "skills-title",
+                      "type": "text",
+                      "text": "Herramientas del oficio",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": "$type.h1",
+                      "fontWeight": 400,
+                      "lineHeight": 1.05,
+                      "letterSpacing": -0.7,
+                      "color": "$color.text"
+                    }
+                  ]
+                },
+                {
+                  "id": "skills-aside",
+                  "type": "text",
+                  "text": "Lo que uso para pensar, construir y pulir experiencias digitales de principio a fin.",
+                  "width": 300,
+                  "fontFamily": "Jost",
+                  "fontSize": "$type.body",
+                  "lineHeight": 1.7,
+                  "color": "$color.text-muted"
+                }
+              ]
+            },
+            {
+              "id": "skills-grid",
+              "type": "frame",
+              "width": "fill",
+              "layout": "row",
+              "gap": 1,
+              "fill": "$color.border",
+              "stroke": {
+                "color": "$color.border",
+                "width": 1
+              },
+              "children": [
+                {
+                  "id": "skill-group-1",
+                  "type": "frame",
+                  "width": "fill",
+                  "height": "fill",
+                  "layout": "column",
+                  "gap": 20,
+                  "padding": 40,
+                  "fill": "$color.surface",
+                  "children": [
+                    {
+                      "id": "skill-group-1-head",
+                      "type": "frame",
+                      "width": "fill",
+                      "layout": "row",
+                      "justifyContent": "space-between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "skill-group-1-title",
+                          "type": "text",
+                          "text": "FRONTEND",
+                          "fontFamily": "Jost",
+                          "fontSize": "$type.label",
+                          "fontWeight": 500,
+                          "letterSpacing": 2.4,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "skill-group-1-num",
+                          "type": "text",
+                          "text": "I",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 20,
+                          "fontStyle": "italic",
+                          "color": "$color.accent"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "skill-group-1-items",
+                      "type": "frame",
+                      "layout": "column",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "id": "sg1-i1",
+                          "type": "text",
+                          "text": "React",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 24,
+                          "fontWeight": 400,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "sg1-i2",
+                          "type": "text",
+                          "text": "TypeScript",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 24,
+                          "fontWeight": 400,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "sg1-i3",
+                          "type": "text",
+                          "text": "JavaScript",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 24,
+                          "fontWeight": 400,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "sg1-i4",
+                          "type": "text",
+                          "text": "HTML y CSS",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 24,
+                          "fontWeight": 400,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "sg1-i5",
+                          "type": "text",
+                          "text": "Tailwind CSS",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 24,
+                          "fontWeight": 400,
+                          "color": "$color.text"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "skill-group-2",
+                  "type": "frame",
+                  "width": "fill",
+                  "height": "fill",
+                  "layout": "column",
+                  "gap": 20,
+                  "padding": 40,
+                  "fill": "$color.surface",
+                  "children": [
+                    {
+                      "id": "skill-group-2-head",
+                      "type": "frame",
+                      "width": "fill",
+                      "layout": "row",
+                      "justifyContent": "space-between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "skill-group-2-title",
+                          "type": "text",
+                          "text": "BACKEND",
+                          "fontFamily": "Jost",
+                          "fontSize": "$type.label",
+                          "fontWeight": 500,
+                          "letterSpacing": 2.4,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "skill-group-2-num",
+                          "type": "text",
+                          "text": "II",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 20,
+                          "fontStyle": "italic",
+                          "color": "$color.accent"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "skill-group-2-items",
+                      "type": "frame",
+                      "layout": "column",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "id": "sg2-i1",
+                          "type": "text",
+                          "text": "Node.js",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 24,
+                          "fontWeight": 400,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "sg2-i2",
+                          "type": "text",
+                          "text": "SQL",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 24,
+                          "fontWeight": 400,
+                          "color": "$color.text"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "skill-group-3",
+                  "type": "frame",
+                  "width": "fill",
+                  "height": "fill",
+                  "layout": "column",
+                  "gap": 20,
+                  "padding": 40,
+                  "fill": "$color.surface",
+                  "children": [
+                    {
+                      "id": "skill-group-3-head",
+                      "type": "frame",
+                      "width": "fill",
+                      "layout": "row",
+                      "justifyContent": "space-between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "skill-group-3-title",
+                          "type": "text",
+                          "text": "FORMA DE TRABAJO",
+                          "fontFamily": "Jost",
+                          "fontSize": "$type.label",
+                          "fontWeight": 500,
+                          "letterSpacing": 2.4,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "skill-group-3-num",
+                          "type": "text",
+                          "text": "III",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 20,
+                          "fontStyle": "italic",
+                          "color": "$color.accent"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "skill-group-3-items",
+                      "type": "frame",
+                      "layout": "column",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "id": "sg3-i1",
+                          "type": "text",
+                          "text": "Desarrollo asistido por IA",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 24,
+                          "fontWeight": 400,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "sg3-i2",
+                          "type": "text",
+                          "text": "Prompt engineering",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 24,
+                          "fontWeight": 400,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "sg3-i3",
+                          "type": "text",
+                          "text": "Resolución de problemas",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 24,
+                          "fontWeight": 400,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "sg3-i4",
+                          "type": "text",
+                          "text": "Trabajo en equipo",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 24,
+                          "fontWeight": 400,
+                          "color": "$color.text"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "contact",
+          "type": "frame",
+          "name": "Contacto",
+          "width": "fill",
+          "layout": "column",
+          "padding": [
+            110,
+            80,
+            56,
+            80
+          ],
+          "gap": 56,
+          "alignItems": "center",
+          "children": [
+            {
+              "id": "contact-label",
+              "type": "text",
+              "text": "CAPÍTULO IV — CONTACTO",
+              "fontFamily": "Jost",
+              "fontSize": "$type.label",
+              "fontWeight": 500,
+              "letterSpacing": 2.4,
+              "color": "$color.accent"
+            },
+            {
+              "id": "contact-rule",
+              "type": "rect",
+              "width": 48,
+              "height": 1,
+              "fill": "$color.accent"
+            },
+            {
+              "id": "contact-title",
+              "type": "text",
+              "text": "¿Lo hacemos realidad?",
+              "fontFamily": "Cormorant Garamond",
+              "fontSize": 104,
+              "fontWeight": 400,
+              "lineHeight": 1,
+              "letterSpacing": -1.2,
+              "color": "$color.text",
+              "textAlign": "center"
+            },
+            {
+              "id": "contact-email-row",
+              "type": "frame",
+              "layout": "row",
+              "alignItems": "center",
+              "gap": 16,
+              "padding": [
+                16,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "id": "contact-email",
+                  "type": "text",
+                  "text": "josediaz.dev10@gmail.com",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 40,
+                  "fontWeight": 500,
+                  "color": "$color.text",
+                  "textDecoration": "underline"
+                },
+                {
+                  "id": "contact-email-icon",
+                  "type": "icon",
+                  "icon": "arrow-up-right",
+                  "size": 28,
+                  "color": "$color.accent"
+                }
+              ]
+            },
+            {
+              "id": "contact-sub",
+              "type": "text",
+              "text": "Respondo en menos de 24 horas — Zulia, Venezuela (GMT-4)",
+              "fontFamily": "Jost",
+              "fontSize": "$type.small",
+              "lineHeight": 1.6,
+              "color": "$color.text-muted"
+            },
+            {
+              "id": "footer",
+              "type": "frame",
+              "width": "fill",
+              "layout": "row",
+              "alignItems": "center",
+              "justifyContent": "space-between",
+              "padding": [
+                48,
+                0,
+                0,
+                0
+              ],
+              "stroke": {
+                "color": "$color.border",
+                "width": [
+                  1,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "children": [
+                {
+                  "id": "footer-copy",
+                  "type": "text",
+                  "text": "© 2026 JOSÉ SÁNCHEZ — HECHO CON CRITERIO EN ZULIA, VE",
+                  "fontFamily": "Jost",
+                  "fontSize": "$type.label",
+                  "fontWeight": 500,
+                  "letterSpacing": 2.4,
+                  "color": "$color.text-muted"
+                },
+                {
+                  "id": "footer-links",
+                  "type": "frame",
+                  "layout": "row",
+                  "gap": 32,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "footer-github",
+                      "type": "frame",
+                      "layout": "row",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "footer-github-label",
+                          "type": "text",
+                          "text": "GITHUB",
+                          "fontFamily": "Jost",
+                          "fontSize": "$type.label",
+                          "fontWeight": 500,
+                          "letterSpacing": 2.4,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "footer-github-icon",
+                          "type": "icon",
+                          "icon": "arrow-up-right",
+                          "size": 12,
+                          "color": "$color.accent"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "footer-phone",
+                      "type": "text",
+                      "text": "+58 412 099 8878",
+                      "fontFamily": "IBM Plex Mono",
+                      "fontSize": 12,
+                      "color": "$color.text-muted"
+                    },
+                    {
+                      "id": "footer-top",
+                      "type": "frame",
+                      "layout": "row",
+                      "gap": 6,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "footer-top-label",
+                          "type": "text",
+                          "text": "VOLVER ARRIBA",
+                          "fontFamily": "Jost",
+                          "fontSize": "$type.label",
+                          "fontWeight": 500,
+                          "letterSpacing": 2.4,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "footer-top-icon",
+                          "type": "icon",
+                          "icon": "arrow-up",
+                          "size": 12,
+                          "color": "$color.accent"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

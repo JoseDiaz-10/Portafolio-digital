@@ -1,0 +1,1958 @@
+{
+  "kpen": 1,
+  "title": "portfolio-neo-brutalist",
+  "themes": {
+    "mode": [
+      "light",
+      "dark"
+    ]
+  },
+  "variables": {
+    "color.bg": {
+      "type": "color",
+      "value": "#0a0a0a",
+      "when": [
+        {
+          "theme": {
+            "mode": "dark"
+          },
+          "value": "#0a0a0a"
+        }
+      ]
+    },
+    "color.surface": {
+      "type": "color",
+      "value": "#1a1a1a",
+      "when": [
+        {
+          "theme": {
+            "mode": "dark"
+          },
+          "value": "#1a1a1a"
+        }
+      ]
+    },
+    "color.surface-alt": {
+      "type": "color",
+      "value": "#2a2a2a",
+      "when": [
+        {
+          "theme": {
+            "mode": "dark"
+          },
+          "value": "#2a2a2a"
+        }
+      ]
+    },
+    "color.text": {
+      "type": "color",
+      "value": "#ffffff",
+      "when": [
+        {
+          "theme": {
+            "mode": "dark"
+          },
+          "value": "#ffffff"
+        }
+      ]
+    },
+    "color.text-muted": {
+      "type": "color",
+      "value": "#888888",
+      "when": [
+        {
+          "theme": {
+            "mode": "dark"
+          },
+          "value": "#888888"
+        }
+      ]
+    },
+    "color.accent": {
+      "type": "color",
+      "value": "#ff006e",
+      "when": [
+        {
+          "theme": {
+            "mode": "dark"
+          },
+          "value": "#ff006e"
+        }
+      ]
+    },
+    "color.accent-2": {
+      "type": "color",
+      "value": "#00f2ff",
+      "when": [
+        {
+          "theme": {
+            "mode": "dark"
+          },
+          "value": "#00f2ff"
+        }
+      ]
+    },
+    "color.accent-contrast": {
+      "type": "color",
+      "value": "#000000",
+      "when": [
+        {
+          "theme": {
+            "mode": "dark"
+          },
+          "value": "#000000"
+        }
+      ]
+    },
+    "color.border": {
+      "type": "color",
+      "value": "#141414",
+      "when": [
+        {
+          "theme": {
+            "mode": "dark"
+          },
+          "value": "#141414"
+        }
+      ]
+    },
+    "type.display": {
+      "type": "number",
+      "value": 110
+    },
+    "type.h1": {
+      "type": "number",
+      "value": 72
+    },
+    "type.h2": {
+      "type": "number",
+      "value": 48
+    },
+    "type.h3": {
+      "type": "number",
+      "value": 32
+    },
+    "type.lead": {
+      "type": "number",
+      "value": 20
+    },
+    "type.body": {
+      "type": "number",
+      "value": 18
+    },
+    "type.small": {
+      "type": "number",
+      "value": 14
+    },
+    "type.label": {
+      "type": "number",
+      "value": 11
+    },
+    "radius.sm": {
+      "type": "number",
+      "value": 0
+    },
+    "radius.md": {
+      "type": "number",
+      "value": 0
+    },
+    "radius.lg": {
+      "type": "number",
+      "value": 0
+    },
+    "radius.button": {
+      "type": "number",
+      "value": 0
+    },
+    "space.2xs": {
+      "type": "number",
+      "value": 4
+    },
+    "space.xs": {
+      "type": "number",
+      "value": 8
+    },
+    "space.sm": {
+      "type": "number",
+      "value": 12
+    },
+    "space.md": {
+      "type": "number",
+      "value": 16
+    },
+    "space.lg": {
+      "type": "number",
+      "value": 24
+    },
+    "space.xl": {
+      "type": "number",
+      "value": 32
+    },
+    "space.2xl": {
+      "type": "number",
+      "value": 48
+    },
+    "space.3xl": {
+      "type": "number",
+      "value": 64
+    },
+    "space.4xl": {
+      "type": "number",
+      "value": 96
+    },
+    "space.5xl": {
+      "type": "number",
+      "value": 128
+    },
+    "space.section": {
+      "type": "number",
+      "value": 144
+    }
+  },
+  "children": [
+    {
+      "id": "home",
+      "type": "frame",
+      "name": "Portafolio · neo-brutalist",
+      "fill": "$color.bg",
+      "height": "hug",
+      "layout": "column",
+      "width": 1440,
+      "x": 0,
+      "y": 0,
+      "clip": true,
+      "children": [
+        {
+          "id": "nav",
+          "type": "frame",
+          "name": "Navegación",
+          "alignItems": "center",
+          "justifyContent": "space-between",
+          "layout": "row",
+          "padding": [
+            24,
+            120
+          ],
+          "stroke": {
+            "color": "$color.border",
+            "width": [
+              0,
+              0,
+              2,
+              0
+            ]
+          },
+          "width": "fill",
+          "children": [
+            {
+              "id": "nav-brand",
+              "type": "frame",
+              "alignItems": "center",
+              "gap": 10,
+              "layout": "row",
+              "children": [
+                {
+                  "id": "nav-mark",
+                  "type": "rect",
+                  "fill": "$color.accent",
+                  "height": 32,
+                  "width": 32
+                },
+                {
+                  "id": "nav-name",
+                  "type": "text",
+                  "color": "$color.text",
+                  "fontFamily": "Bricolage Grotesque",
+                  "fontSize": 18,
+                  "fontWeight": 800,
+                  "letterSpacing": -0.5,
+                  "text": "JOSÉ SÁNCHEZ",
+                  "textTransform": "uppercase"
+                }
+              ]
+            },
+            {
+              "id": "nav-links",
+              "type": "frame",
+              "alignItems": "center",
+              "gap": 40,
+              "layout": "row",
+              "children": [
+                {
+                  "id": "nav-1",
+                  "type": "text",
+                  "color": "$color.text-muted",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 12,
+                  "fontWeight": 600,
+                  "letterSpacing": 1.7,
+                  "text": "PROYECTOS",
+                  "textTransform": "uppercase"
+                },
+                {
+                  "id": "nav-2",
+                  "type": "text",
+                  "color": "$color.text-muted",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 12,
+                  "fontWeight": 600,
+                  "letterSpacing": 1.7,
+                  "text": "SOBRE MÍ",
+                  "textTransform": "uppercase"
+                },
+                {
+                  "id": "nav-3",
+                  "type": "text",
+                  "color": "$color.text-muted",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 12,
+                  "fontWeight": 600,
+                  "letterSpacing": 1.7,
+                  "text": "HABILIDADES",
+                  "textTransform": "uppercase"
+                }
+              ]
+            },
+            {
+              "id": "nav-cta",
+              "type": "frame",
+              "alignItems": "center",
+              "gap": 8,
+              "layout": "row",
+              "padding": [
+                10,
+                24
+              ],
+              "stroke": {
+                "color": "$color.text",
+                "width": 2
+              },
+              "children": [
+                {
+                  "id": "nav-cta-label",
+                  "type": "text",
+                  "color": "$color.text",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 12,
+                  "fontWeight": 700,
+                  "letterSpacing": 1.7,
+                  "text": "CONTACTO",
+                  "textTransform": "uppercase"
+                },
+                {
+                  "id": "nav-cta-arrow",
+                  "type": "icon",
+                  "color": "$color.text",
+                  "icon": "arrow-up-right",
+                  "size": 14
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hero",
+          "type": "frame",
+          "name": "Hero",
+          "alignItems": "center",
+          "gap": 56,
+          "layout": "column",
+          "padding": [
+            120,
+            120,
+            100,
+            120
+          ],
+          "width": "fill",
+          "children": [
+            {
+              "id": "hero-kicker",
+              "type": "frame",
+              "alignItems": "center",
+              "gap": 12,
+              "layout": "row",
+              "children": [
+                {
+                  "id": "hero-dot",
+                  "type": "ellipse",
+                  "fill": "$color.accent-2",
+                  "height": 10,
+                  "width": 10
+                },
+                {
+                  "id": "hero-label",
+                  "type": "text",
+                  "color": "$color.accent",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 12,
+                  "fontWeight": 600,
+                  "letterSpacing": 1.7,
+                  "text": "DISPONIBLE PARA PROYECTOS",
+                  "textTransform": "uppercase"
+                }
+              ]
+            },
+            {
+              "id": "hero-title",
+              "type": "text",
+              "color": "$color.text",
+              "fontFamily": "Bricolage Grotesque",
+              "fontSize": 150,
+              "fontWeight": 800,
+              "letterSpacing": -3,
+              "lineHeight": 0.9,
+              "text": "JOSÉ",
+              "textTransform": "uppercase"
+            },
+            {
+              "id": "hero-title-2",
+              "type": "text",
+              "color": "$color.accent",
+              "fontFamily": "Bricolage Grotesque",
+              "fontSize": 150,
+              "fontWeight": 800,
+              "letterSpacing": -3,
+              "lineHeight": 0.9,
+              "text": "SÁNCHEZ",
+              "textTransform": "uppercase"
+            },
+            {
+              "id": "hero-sub",
+              "type": "text",
+              "color": "$color.text-muted",
+              "fontFamily": "JetBrains Mono",
+              "fontSize": 16,
+              "lineHeight": 1.6,
+              "text": "Interfaces que rompen reglas. Desarrollo frontend con React, TypeScript y atención obsesiva al detalle.",
+              "width": 560
+            },
+            {
+              "id": "hero-actions",
+              "type": "frame",
+              "alignItems": "center",
+              "gap": 20,
+              "layout": "row",
+              "padding": [
+                24,
+                0,
+                0,
+                0
+              ],
+              "children": [
+                {
+                  "id": "hero-btn-1",
+                  "type": "frame",
+                  "alignItems": "center",
+                  "gap": 8,
+                  "layout": "row",
+                  "padding": [
+                    14,
+                    32
+                  ],
+                  "stroke": {
+                    "color": "$color.text",
+                    "width": 2
+                  },
+                  "children": [
+                    {
+                      "id": "hero-btn-1-label",
+                      "type": "text",
+                      "color": "$color.text",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 12,
+                      "fontWeight": 700,
+                      "letterSpacing": 1.7,
+                      "text": "VER PROYECTOS",
+                      "textTransform": "uppercase"
+                    },
+                    {
+                      "id": "hero-btn-1-arrow",
+                      "type": "icon",
+                      "color": "$color.text",
+                      "icon": "arrow-up-right",
+                      "size": 14
+                    }
+                  ]
+                },
+                {
+                  "id": "hero-btn-2",
+                  "type": "frame",
+                  "alignItems": "center",
+                  "gap": 8,
+                  "layout": "row",
+                  "padding": [
+                    14,
+                    32
+                  ],
+                  "fill": "$color.accent",
+                  "children": [
+                    {
+                      "id": "hero-btn-2-label",
+                      "type": "text",
+                      "color": "$color.accent-contrast",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 12,
+                      "fontWeight": 700,
+                      "letterSpacing": 1.7,
+                      "text": "ESCRÍBIME",
+                      "textTransform": "uppercase"
+                    },
+                    {
+                      "id": "hero-btn-2-arrow",
+                      "type": "icon",
+                      "color": "$color.accent-contrast",
+                      "icon": "arrow-up-right",
+                      "size": 14
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "hero-visual",
+              "type": "frame",
+              "name": "Visual JS",
+              "alignItems": "center",
+              "justifyContent": "center",
+              "layout": "column",
+              "width": 400,
+              "height": "hug",
+              "children": [
+                {
+                  "id": "hero-js",
+                  "type": "text",
+                  "color": "#ffffff",
+                  "fontFamily": "Bricolage Grotesque",
+                  "fontSize": 280,
+                  "fontWeight": 800,
+                  "letterSpacing": -6,
+                  "lineHeight": 1,
+                  "text": "JS",
+                  "textTransform": "uppercase"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hero-marquee",
+          "type": "frame",
+          "padding": [
+            32,
+            0,
+            0,
+            0
+          ],
+          "stroke": {
+            "color": "$color.border",
+            "width": [
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          "width": "fill",
+          "layout": "row",
+          "children": [
+            {
+              "id": "marquee-track",
+              "type": "frame",
+              "width": "fill",
+              "layout": "row",
+              "children": [
+                {
+                  "id": "marquee-group",
+                  "type": "frame",
+                  "layout": "row",
+                  "gap": 40,
+                  "children": [
+                    {
+                      "id": "m1",
+                      "type": "text",
+                      "color": "$color.accent",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 20,
+                      "fontWeight": 800,
+                      "text": "REACT"
+                    },
+                    {
+                      "id": "m2",
+                      "type": "text",
+                      "color": "$color.accent",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 20,
+                      "fontWeight": 800,
+                      "text": "TYPESCRIPT"
+                    },
+                    {
+                      "id": "m3",
+                      "type": "text",
+                      "color": "$color.accent",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 20,
+                      "fontWeight": 800,
+                      "text": "JAVASCRIPT"
+                    },
+                    {
+                      "id": "m4",
+                      "type": "text",
+                      "color": "$color.accent",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 20,
+                      "fontWeight": 800,
+                      "text": "TAILWIND CSS"
+                    },
+                    {
+                      "id": "m5",
+                      "type": "text",
+                      "color": "$color.accent",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 20,
+                      "fontWeight": 800,
+                      "text": "NODE.JS"
+                    },
+                    {
+                      "id": "m6",
+                      "type": "text",
+                      "color": "$color.accent",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 20,
+                      "fontWeight": 800,
+                      "text": "SQL"
+                    },
+                    {
+                      "id": "m7",
+                      "type": "text",
+                      "color": "$color.accent-2",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 20,
+                      "fontWeight": 800,
+                      "text": "NEO-BRUTALISM"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "projects",
+          "type": "frame",
+          "name": "Proyectos",
+          "width": "fill",
+          "layout": "column",
+          "padding": [
+            112,
+            120,
+            104,
+            120
+          ],
+          "gap": 64,
+          "stroke": {
+            "color": "$color.border",
+            "width": [
+              2,
+              0,
+              0,
+              0
+            ]
+          },
+          "children": [
+            {
+              "id": "projects-head",
+              "type": "frame",
+              "width": "fill",
+              "layout": "row",
+              "alignItems": "end",
+              "justifyContent": "space-between",
+              "children": [
+                {
+                  "id": "projects-head-left",
+                  "type": "frame",
+                  "layout": "column",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "id": "projects-label",
+                      "type": "text",
+                      "text": "CAPÍTULO I — TRABAJO",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 12,
+                      "fontWeight": 700,
+                      "letterSpacing": 1.7,
+                      "textTransform": "uppercase",
+                      "color": "$color.accent"
+                    },
+                    {
+                      "id": "projects-title",
+                      "type": "text",
+                      "text": "PROYECTOS",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 80,
+                      "fontWeight": 800,
+                      "lineHeight": 0.95,
+                      "letterSpacing": -2,
+                      "textTransform": "uppercase",
+                      "color": "$color.text"
+                    }
+                  ]
+                },
+                {
+                  "id": "projects-aside",
+                  "type": "text",
+                  "text": "Cuatro piezas construidas con criterio técnico y atención obsesiva al detalle.",
+                  "width": 320,
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 16,
+                  "lineHeight": 1.7,
+                  "color": "$color.text-muted"
+                }
+              ]
+            },
+            {
+              "id": "projects-grid",
+              "type": "frame",
+              "width": "fill",
+              "layout": "column",
+              "children": [
+                {
+                  "id": "project-1",
+                  "type": "frame",
+                  "width": "fill",
+                  "layout": "row",
+                  "alignItems": "center",
+                  "gap": 48,
+                  "padding": [
+                    40,
+                    0,
+                    40,
+                    0
+                  ],
+                  "stroke": {
+                    "color": "$color.border",
+                    "width": [
+                      2,
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "children": [
+                    {
+                      "id": "p1-num",
+                      "type": "text",
+                      "text": "01",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 12,
+                      "fontWeight": 700,
+                      "color": "$color.accent"
+                    },
+                    {
+                      "id": "p1-body",
+                      "type": "frame",
+                      "width": "fill",
+                      "layout": "column",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "id": "p1-title",
+                          "type": "text",
+                          "text": "Sistema de registro para comedores comunitarios",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 32,
+                          "fontWeight": 800,
+                          "lineHeight": 1.1,
+                          "letterSpacing": -1,
+                          "textTransform": "uppercase",
+                          "color": "$color.text",
+                          "width": "fill"
+                        },
+                        {
+                          "id": "p1-desc",
+                          "type": "text",
+                          "text": "Aplicación para apoyar el registro y la organización de información de usuarios en comedores comunitarios.",
+                          "width": 560,
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 14,
+                          "lineHeight": 1.7,
+                          "color": "$color.text-muted"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "p1-tags",
+                      "type": "frame",
+                      "layout": "column",
+                      "gap": 6,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "id": "p1-tag-1",
+                          "type": "text",
+                          "text": "REACT",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 12,
+                          "fontWeight": 700,
+                          "letterSpacing": 1.7,
+                          "textTransform": "uppercase",
+                          "color": "$color.text-muted"
+                        },
+                        {
+                          "id": "p1-tag-2",
+                          "type": "text",
+                          "text": "2025",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 12,
+                          "color": "$color.accent-2"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "p1-arrow",
+                      "type": "icon",
+                      "icon": "arrow-up-right",
+                      "size": 24,
+                      "color": "$color.text"
+                    }
+                  ]
+                },
+                {
+                  "id": "project-2",
+                  "type": "frame",
+                  "width": "fill",
+                  "layout": "row",
+                  "alignItems": "center",
+                  "gap": 48,
+                  "padding": [
+                    40,
+                    0,
+                    40,
+                    0
+                  ],
+                  "stroke": {
+                    "color": "$color.border",
+                    "width": [
+                      2,
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "children": [
+                    {
+                      "id": "p2-num",
+                      "type": "text",
+                      "text": "02",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 12,
+                      "fontWeight": 700,
+                      "color": "$color.accent"
+                    },
+                    {
+                      "id": "p2-body",
+                      "type": "frame",
+                      "width": "fill",
+                      "layout": "column",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "id": "p2-title",
+                          "type": "text",
+                          "text": "Tienda de guitarras",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 32,
+                          "fontWeight": 800,
+                          "lineHeight": 1.1,
+                          "letterSpacing": -1,
+                          "textTransform": "uppercase",
+                          "color": "$color.text",
+                          "width": "fill"
+                        },
+                        {
+                          "id": "p2-desc",
+                          "type": "text",
+                          "text": "Tienda en línea con catálogo y carrito, construida con componentes reutilizables y estilos adaptables.",
+                          "width": 560,
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 14,
+                          "lineHeight": 1.7,
+                          "color": "$color.text-muted"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "p2-tags",
+                      "type": "frame",
+                      "layout": "column",
+                      "gap": 6,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "id": "p2-tag-1",
+                          "type": "text",
+                          "text": "TYPESCRIPT",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 12,
+                          "fontWeight": 700,
+                          "letterSpacing": 1.7,
+                          "textTransform": "uppercase",
+                          "color": "$color.text-muted"
+                        },
+                        {
+                          "id": "p2-tag-2",
+                          "type": "text",
+                          "text": "2025",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 12,
+                          "color": "$color.accent-2"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "p2-arrow",
+                      "type": "icon",
+                      "icon": "arrow-up-right",
+                      "size": 24,
+                      "color": "$color.text"
+                    }
+                  ]
+                },
+                {
+                  "id": "project-3",
+                  "type": "frame",
+                  "width": "fill",
+                  "layout": "row",
+                  "alignItems": "center",
+                  "gap": 48,
+                  "padding": [
+                    40,
+                    0,
+                    40,
+                    0
+                  ],
+                  "stroke": {
+                    "color": "$color.border",
+                    "width": [
+                      2,
+                      0,
+                      0,
+                      0
+                    ]
+                  },
+                  "children": [
+                    {
+                      "id": "p3-num",
+                      "type": "text",
+                      "text": "03",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 12,
+                      "fontWeight": 700,
+                      "color": "$color.accent"
+                    },
+                    {
+                      "id": "p3-body",
+                      "type": "frame",
+                      "width": "fill",
+                      "layout": "column",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "id": "p3-title",
+                          "type": "text",
+                          "text": "Biblioteca de prompts",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 32,
+                          "fontWeight": 800,
+                          "lineHeight": 1.1,
+                          "letterSpacing": -1,
+                          "textTransform": "uppercase",
+                          "color": "$color.text",
+                          "width": "fill"
+                        },
+                        {
+                          "id": "p3-desc",
+                          "type": "text",
+                          "text": "Aplicación para guardar, organizar y reutilizar prompts de inteligencia artificial.",
+                          "width": 560,
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 14,
+                          "lineHeight": 1.7,
+                          "color": "$color.text-muted"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "p3-tags",
+                      "type": "frame",
+                      "layout": "column",
+                      "gap": 6,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "id": "p3-tag-1",
+                          "type": "text",
+                          "text": "IA APLICADA",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 12,
+                          "fontWeight": 700,
+                          "letterSpacing": 1.7,
+                          "textTransform": "uppercase",
+                          "color": "$color.text-muted"
+                        },
+                        {
+                          "id": "p3-tag-2",
+                          "type": "text",
+                          "text": "2024",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 12,
+                          "color": "$color.accent-2"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "p3-arrow",
+                      "type": "icon",
+                      "icon": "arrow-up-right",
+                      "size": 24,
+                      "color": "$color.text"
+                    }
+                  ]
+                },
+                {
+                  "id": "project-4",
+                  "type": "frame",
+                  "width": "fill",
+                  "layout": "row",
+                  "alignItems": "center",
+                  "gap": 48,
+                  "padding": [
+                    40,
+                    0,
+                    40,
+                    0
+                  ],
+                  "stroke": {
+                    "color": "$color.border",
+                    "width": [
+                      2,
+                      0,
+                      2,
+                      0
+                    ]
+                  },
+                  "children": [
+                    {
+                      "id": "p4-num",
+                      "type": "text",
+                      "text": "04",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 12,
+                      "fontWeight": 700,
+                      "color": "$color.accent"
+                    },
+                    {
+                      "id": "p4-body",
+                      "type": "frame",
+                      "width": "fill",
+                      "layout": "column",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "id": "p4-title",
+                          "type": "text",
+                          "text": "Calculadora de propinas",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 32,
+                          "fontWeight": 800,
+                          "lineHeight": 1.1,
+                          "letterSpacing": -1,
+                          "textTransform": "uppercase",
+                          "color": "$color.text",
+                          "width": "fill"
+                        },
+                        {
+                          "id": "p4-desc",
+                          "type": "text",
+                          "text": "Calculadora de propinas y división de cuentas con interfaz clara y resultados inmediatos.",
+                          "width": 560,
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 14,
+                          "lineHeight": 1.7,
+                          "color": "$color.text-muted"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "p4-tags",
+                      "type": "frame",
+                      "layout": "column",
+                      "gap": 6,
+                      "alignItems": "end",
+                      "children": [
+                        {
+                          "id": "p4-tag-1",
+                          "type": "text",
+                          "text": "JAVASCRIPT",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 12,
+                          "fontWeight": 700,
+                          "letterSpacing": 1.7,
+                          "textTransform": "uppercase",
+                          "color": "$color.text-muted"
+                        },
+                        {
+                          "id": "p4-tag-2",
+                          "type": "text",
+                          "text": "2024",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 12,
+                          "color": "$color.accent-2"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "p4-arrow",
+                      "type": "icon",
+                      "icon": "arrow-up-right",
+                      "size": 24,
+                      "color": "$color.text"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "about",
+          "type": "frame",
+          "name": "Sobre mí",
+          "width": "fill",
+          "layout": "column",
+          "padding": [
+            112,
+            120,
+            104,
+            120
+          ],
+          "gap": 80,
+          "fill": "$color.surface-alt",
+          "children": [
+            {
+              "id": "about-head",
+              "type": "frame",
+              "width": "fill",
+              "layout": "column",
+              "gap": 24,
+              "alignItems": "center",
+              "children": [
+                {
+                  "id": "about-label",
+                  "type": "text",
+                  "text": "CAPÍTULO II — SOBRE MÍ",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 12,
+                  "fontWeight": 700,
+                  "letterSpacing": 1.7,
+                  "textTransform": "uppercase",
+                  "color": "$color.text"
+                },
+                {
+                  "id": "about-rule",
+                  "type": "rect",
+                  "width": 48,
+                  "height": 2,
+                  "fill": "$color.accent"
+                },
+                {
+                  "id": "about-title",
+                  "type": "text",
+                  "text": "CÓDIGO CON PERSPECTIVA",
+                  "fontFamily": "Bricolage Grotesque",
+                  "fontSize": 64,
+                  "fontWeight": 800,
+                  "lineHeight": 1,
+                  "letterSpacing": -1.5,
+                  "textTransform": "uppercase",
+                  "color": "$color.text",
+                  "textAlign": "center"
+                }
+              ]
+            },
+            {
+              "id": "about-cols",
+              "type": "frame",
+              "width": "fill",
+              "layout": "row",
+              "gap": 80,
+              "alignItems": "start",
+              "children": [
+                {
+                  "id": "about-story",
+                  "type": "frame",
+                  "width": "fill",
+                  "layout": "column",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "id": "about-story-label",
+                      "type": "text",
+                      "text": "PERFIL",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 12,
+                      "fontWeight": 700,
+                      "letterSpacing": 1.7,
+                      "textTransform": "uppercase",
+                      "color": "$color.text"
+                    },
+                    {
+                      "id": "about-story-text",
+                      "type": "text",
+                      "text": "Soy José, desarrollador frontend y estudiante de Técnico en Informática en el Zulia, Venezuela. Combino curiosidad, criterio técnico y atención al detalle para crear interfaces que se sienten naturales desde el primer uso.",
+                      "width": "fill",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 20,
+                      "fontWeight": 300,
+                      "lineHeight": 1.6,
+                      "color": "$color.text"
+                    },
+                    {
+                      "id": "about-story-text-2",
+                      "type": "text",
+                      "text": "Uso la inteligencia artificial como apoyo para investigar y mejorar soluciones, sin soltar el criterio técnico ni la atención a las personas usuarias.",
+                      "width": "fill",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 16,
+                      "lineHeight": 1.7,
+                      "color": "$color.text"
+                    },
+                    {
+                      "id": "about-sign",
+                      "type": "text",
+                      "text": "— JOSÉ SÁNCHEZ",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontStyle": "normal",
+                      "fontSize": 24,
+                      "color": "$color.accent",
+                      "textTransform": "uppercase"
+                    }
+                  ]
+                },
+                {
+                  "id": "about-exp",
+                  "type": "frame",
+                  "width": "fill",
+                  "layout": "column",
+                  "gap": 0,
+                  "children": [
+                    {
+                      "id": "about-exp-label",
+                      "type": "text",
+                      "text": "TRAYECTORIA",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 12,
+                      "fontWeight": 700,
+                      "letterSpacing": 1.7,
+                      "textTransform": "uppercase",
+                      "color": "$color.text"
+                    },
+                    {
+                      "id": "exp-1",
+                      "type": "frame",
+                      "width": "fill",
+                      "layout": "column",
+                      "gap": 8,
+                      "padding": [
+                        24,
+                        0,
+                        24,
+                        0
+                      ],
+                      "stroke": {
+                        "color": "$color.border",
+                        "width": [
+                          0,
+                          0,
+                          2,
+                          0
+                        ]
+                      },
+                      "children": [
+                        {
+                          "id": "exp-1-top",
+                          "type": "frame",
+                          "width": "fill",
+                          "layout": "row",
+                          "justifyContent": "space-between",
+                          "children": [
+                            {
+                              "id": "exp-1-period",
+                              "type": "text",
+                              "text": "2024 — 2025",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 12,
+                              "color": "$color.text"
+                            },
+                            {
+                              "id": "exp-1-company",
+                              "type": "text",
+                              "text": "TIEMPO COMPLETO",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 12,
+                              "fontWeight": 700,
+                              "letterSpacing": 1.7,
+                              "textTransform": "uppercase",
+                              "color": "$color.text"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "exp-1-role",
+                          "type": "text",
+                          "text": "DESARROLLADOR FRONTEND",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 24,
+                          "fontWeight": 800,
+                          "color": "$color.text",
+                          "textTransform": "uppercase"
+                        },
+                        {
+                          "id": "exp-1-desc",
+                          "type": "text",
+                          "text": "Interfaces dinámicas con React y TypeScript, componentes reutilizables y atención al rendimiento.",
+                          "width": "fill",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 14,
+                          "lineHeight": 1.6,
+                          "color": "$color.text"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "exp-2",
+                      "type": "frame",
+                      "width": "fill",
+                      "layout": "column",
+                      "gap": 8,
+                      "padding": [
+                        24,
+                        0,
+                        24,
+                        0
+                      ],
+                      "stroke": {
+                        "color": "$color.border",
+                        "width": [
+                          0,
+                          0,
+                          2,
+                          0
+                        ]
+                      },
+                      "children": [
+                        {
+                          "id": "exp-2-top",
+                          "type": "frame",
+                          "width": "fill",
+                          "layout": "row",
+                          "justifyContent": "space-between",
+                          "children": [
+                            {
+                              "id": "exp-2-period",
+                              "type": "text",
+                              "text": "POR PROYECTO",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 12,
+                              "color": "$color.text"
+                            },
+                            {
+                              "id": "exp-2-company",
+                              "type": "text",
+                              "text": "INDEPENDIENTE",
+                              "fontFamily": "JetBrains Mono",
+                              "fontSize": 12,
+                              "fontWeight": 700,
+                              "letterSpacing": 1.7,
+                              "textTransform": "uppercase",
+                              "color": "$color.text"
+                            }
+                          ]
+                        },
+                        {
+                          "id": "exp-2-role",
+                          "type": "text",
+                          "text": "DESARROLLADOR FREELANCE",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 24,
+                          "fontWeight": 800,
+                          "color": "$color.text",
+                          "textTransform": "uppercase"
+                        },
+                        {
+                          "id": "exp-2-desc",
+                          "type": "text",
+                          "text": "Aplicaciones web personalizadas según las necesidades de cada proyecto y proceso de negocio.",
+                          "width": "fill",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 14,
+                          "lineHeight": 1.6,
+                          "color": "$color.text"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "exp-edu",
+                      "type": "frame",
+                      "width": "fill",
+                      "layout": "row",
+                      "justifyContent": "space-between",
+                      "alignItems": "baseline",
+                      "padding": [
+                        24,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "id": "exp-edu-title",
+                          "type": "text",
+                          "text": "TÉCNICO EN INFORMÁTICA",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 20,
+                          "fontWeight": 800,
+                          "color": "$color.text",
+                          "textTransform": "uppercase"
+                        },
+                        {
+                          "id": "exp-edu-detail",
+                          "type": "text",
+                          "text": "EN CURSO — ÚLTIMO AÑO",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 12,
+                          "fontWeight": 700,
+                          "letterSpacing": 1.7,
+                          "textTransform": "uppercase",
+                          "color": "$color.text"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "skills",
+          "type": "frame",
+          "name": "Habilidades",
+          "width": "fill",
+          "layout": "column",
+          "padding": [
+            112,
+            120,
+            104,
+            120
+          ],
+          "gap": 72,
+          "fill": "$color.text",
+          "theme": {
+            "mode": "dark"
+          },
+          "children": [
+            {
+              "id": "skills-head",
+              "type": "frame",
+              "width": "fill",
+              "layout": "row",
+              "alignItems": "end",
+              "justifyContent": "space-between",
+              "children": [
+                {
+                  "id": "skills-head-left",
+                  "type": "frame",
+                  "layout": "column",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "id": "skills-label",
+                      "type": "text",
+                      "text": "CAPÍTULO III — INSTRUMENTOS",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 12,
+                      "fontWeight": 700,
+                      "letterSpacing": 1.7,
+                      "textTransform": "uppercase",
+                      "color": "$color.bg"
+                    },
+                    {
+                      "id": "skills-title",
+                      "type": "text",
+                      "text": "HERRAMIENTAS DEL OFICIO",
+                      "fontFamily": "Bricolage Grotesque",
+                      "fontSize": 80,
+                      "fontWeight": 800,
+                      "lineHeight": 0.95,
+                      "letterSpacing": -2,
+                      "textTransform": "uppercase",
+                      "color": "$color.bg"
+                    }
+                  ]
+                },
+                {
+                  "id": "skills-aside",
+                  "type": "text",
+                  "text": "Lo que uso para pensar, construir y pulir experiencias digitales de principio a fin.",
+                  "width": "fill",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 16,
+                  "lineHeight": 1.7,
+                  "color": "$color.bg"
+                }
+              ]
+            },
+            {
+              "id": "skills-grid",
+              "type": "frame",
+              "width": "fill",
+              "layout": "row",
+              "gap": 2,
+              "fill": "$color.border",
+              "children": [
+                {
+                  "id": "skill-group-1",
+                  "type": "frame",
+                  "width": "fill",
+                  "height": "fill",
+                  "layout": "column",
+                  "gap": 20,
+                  "padding": 40,
+                  "fill": "$color.surface",
+                  "children": [
+                    {
+                      "id": "sg1-head",
+                      "type": "frame",
+                      "width": "fill",
+                      "layout": "row",
+                      "justifyContent": "space-between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "sg1-title",
+                          "type": "text",
+                          "text": "FRONTEND",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 12,
+                          "fontWeight": 700,
+                          "letterSpacing": 1.7,
+                          "textTransform": "uppercase",
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "sg1-num",
+                          "type": "text",
+                          "text": "I",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 20,
+                          "fontStyle": "normal",
+                          "color": "$color.accent"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "sg1-items",
+                      "type": "frame",
+                      "layout": "column",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "id": "sg1-i1",
+                          "type": "text",
+                          "text": "React",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 22,
+                          "fontWeight": 500,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "sg1-i2",
+                          "type": "text",
+                          "text": "TypeScript",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 22,
+                          "fontWeight": 500,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "sg1-i3",
+                          "type": "text",
+                          "text": "JavaScript",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 22,
+                          "fontWeight": 500,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "sg1-i4",
+                          "type": "text",
+                          "text": "HTML y CSS",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 22,
+                          "fontWeight": 500,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "sg1-i5",
+                          "type": "text",
+                          "text": "Tailwind CSS",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 22,
+                          "fontWeight": 500,
+                          "color": "$color.text"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "skill-group-2",
+                  "type": "frame",
+                  "width": "fill",
+                  "height": "fill",
+                  "layout": "column",
+                  "gap": 20,
+                  "padding": 40,
+                  "fill": "$color.surface",
+                  "children": [
+                    {
+                      "id": "sg2-head",
+                      "type": "frame",
+                      "width": "fill",
+                      "layout": "row",
+                      "justifyContent": "space-between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "sg2-title",
+                          "type": "text",
+                          "text": "BACKEND",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 12,
+                          "fontWeight": 700,
+                          "letterSpacing": 1.7,
+                          "textTransform": "uppercase",
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "sg2-num",
+                          "type": "text",
+                          "text": "II",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 20,
+                          "fontStyle": "normal",
+                          "color": "$color.accent"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "sg2-items",
+                      "type": "frame",
+                      "layout": "column",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "id": "sg2-i1",
+                          "type": "text",
+                          "text": "Node.js",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 22,
+                          "fontWeight": 500,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "sg2-i2",
+                          "type": "text",
+                          "text": "SQL",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 22,
+                          "fontWeight": 500,
+                          "color": "$color.text"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "skill-group-3",
+                  "type": "frame",
+                  "width": "fill",
+                  "height": "fill",
+                  "layout": "column",
+                  "gap": 20,
+                  "padding": 40,
+                  "fill": "$color.surface",
+                  "children": [
+                    {
+                      "id": "sg3-head",
+                      "type": "frame",
+                      "width": "fill",
+                      "layout": "row",
+                      "justifyContent": "space-between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "sg3-title",
+                          "type": "text",
+                          "text": "FORMA DE TRABAJO",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 12,
+                          "fontWeight": 700,
+                          "letterSpacing": 1.7,
+                          "textTransform": "uppercase",
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "sg3-num",
+                          "type": "text",
+                          "text": "III",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 20,
+                          "fontStyle": "normal",
+                          "color": "$color.accent"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "sg3-items",
+                      "type": "frame",
+                      "layout": "column",
+                      "gap": 10,
+                      "children": [
+                        {
+                          "id": "sg3-i1",
+                          "type": "text",
+                          "text": "Desarrollo asistido por IA",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 22,
+                          "fontWeight": 500,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "sg3-i2",
+                          "type": "text",
+                          "text": "Prompt engineering",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 22,
+                          "fontWeight": 500,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "sg3-i3",
+                          "type": "text",
+                          "text": "Resolución de problemas",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 22,
+                          "fontWeight": 500,
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "sg3-i4",
+                          "type": "text",
+                          "text": "Trabajo en equipo",
+                          "fontFamily": "Bricolage Grotesque",
+                          "fontSize": 22,
+                          "fontWeight": 500,
+                          "color": "$color.text"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "contact",
+          "type": "frame",
+          "name": "Contacto",
+          "width": "fill",
+          "layout": "column",
+          "padding": [
+            120,
+            120,
+            64,
+            120
+          ],
+          "gap": 56,
+          "alignItems": "center",
+          "children": [
+            {
+              "id": "contact-label",
+              "type": "text",
+              "text": "CAPÍTULO IV — CONTACTO",
+              "fontFamily": "JetBrains Mono",
+              "fontSize": 12,
+              "fontWeight": 700,
+              "letterSpacing": 1.7,
+              "textTransform": "uppercase",
+              "color": "$color.accent"
+            },
+            {
+              "id": "contact-rule",
+              "type": "rect",
+              "width": 48,
+              "height": 2,
+              "fill": "$color.accent"
+            },
+            {
+              "id": "contact-title",
+              "type": "text",
+              "text": "¿LO HACEMOS REALIDAD?",
+              "fontFamily": "Bricolage Grotesque",
+              "fontSize": 120,
+              "fontWeight": 800,
+              "lineHeight": 0.9,
+              "letterSpacing": -3,
+              "textTransform": "uppercase",
+              "color": "$color.text",
+              "textAlign": "center"
+            },
+            {
+              "id": "contact-email",
+              "type": "text",
+              "text": "josediaz.dev10@gmail.com",
+              "fontFamily": "Bricolage Grotesque",
+              "fontSize": 36,
+              "fontWeight": 800,
+              "color": "$color.accent",
+              "textDecoration": "underline"
+            },
+            {
+              "id": "contact-sub",
+              "type": "text",
+              "text": "RESPONDO EN MENOS DE 24 HORAS — ZULIA, VENEZUELA (GMT-4)",
+              "fontFamily": "JetBrains Mono",
+              "fontSize": 12,
+              "fontWeight": 700,
+              "letterSpacing": 1.7,
+              "textTransform": "uppercase",
+              "color": "$color.text-muted",
+              "width": "fill"
+            },
+            {
+              "id": "footer",
+              "type": "frame",
+              "width": "fill",
+              "layout": "row",
+              "alignItems": "center",
+              "justifyContent": "space-between",
+              "padding": [
+                64,
+                0,
+                0,
+                0
+              ],
+              "stroke": {
+                "color": "$color.border",
+                "width": [
+                  2,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "children": [
+                {
+                  "id": "footer-copy",
+                  "type": "text",
+                  "text": "© 2026 JOSÉ SÁNCHEZ · HECHO CON CRITERIO EN ZULIA, VE",
+                  "fontFamily": "JetBrains Mono",
+                  "fontSize": 12,
+                  "fontWeight": 700,
+                  "letterSpacing": 1.7,
+                  "textTransform": "uppercase",
+                  "color": "$color.text-muted",
+                  "width": "fill"
+                },
+                {
+                  "id": "footer-links",
+                  "type": "frame",
+                  "layout": "row",
+                  "gap": 40,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "id": "footer-github",
+                      "type": "frame",
+                      "layout": "row",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "footer-github-label",
+                          "type": "text",
+                          "text": "GITHUB",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 12,
+                          "fontWeight": 700,
+                          "letterSpacing": 1.7,
+                          "textTransform": "uppercase",
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "footer-github-icon",
+                          "type": "icon",
+                          "icon": "arrow-up-right",
+                          "size": 12,
+                          "color": "$color.accent"
+                        }
+                      ]
+                    },
+                    {
+                      "id": "footer-phone",
+                      "type": "text",
+                      "text": "+58 412 099 8878",
+                      "fontFamily": "JetBrains Mono",
+                      "fontSize": 12,
+                      "color": "$color.text-muted"
+                    },
+                    {
+                      "id": "footer-top",
+                      "type": "frame",
+                      "layout": "row",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "id": "footer-top-label",
+                          "type": "text",
+                          "text": "VOLVER ARRIBA",
+                          "fontFamily": "JetBrains Mono",
+                          "fontSize": 12,
+                          "fontWeight": 700,
+                          "letterSpacing": 1.7,
+                          "textTransform": "uppercase",
+                          "color": "$color.text"
+                        },
+                        {
+                          "id": "footer-top-icon",
+                          "type": "icon",
+                          "icon": "arrow-up",
+                          "size": 12,
+                          "color": "$color.accent"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

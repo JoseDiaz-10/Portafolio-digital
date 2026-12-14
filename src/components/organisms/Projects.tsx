@@ -1,32 +1,27 @@
 import { projects } from "../../data/portfolio";
-import { Reveal } from "../atoms/Reveal";
-import { ProjectCard } from "../molecules/ProjectCard";
 
 export function Projects() {
   return (
-    <section id="trabajo" className="section projects-section">
-      <div className="site-shell">
-        <Reveal>
-          <div className="section-head">
-            <div>
-              <span className="eyebrow">
-                <span className="eyebrow-index">01</span> Proyectos
-              </span>
-              <h2 className="section-title">
-                Cosas que <em>he construido</em>
-              </h2>
-            </div>
-            <p className="section-aside">
-              Ideas llevadas a producto: soluciones prácticas, interfaces
-              claras y atención a cada detalle.
-            </p>
+    <section id="trabajo" className="projects">
+      <div className="container">
+        <div className="projects-head">
+          <div>
+            <p className="eyebrow projects-eyebrow">// 01 — proyectos seleccionados</p>
+            <h2 className="projects-title">Trabajo seleccionado</h2>
           </div>
-        </Reveal>
-        <div className="project-grid">
+          <p className="projects-count">4 proyectos · 2024 — 2026</p>
+        </div>
+
+        <div className="projects-list">
           {projects.map((project, index) => (
-            <Reveal key={project.title} delay={index * 70}>
-              <ProjectCard project={project} index={index} />
-            </Reveal>
+            <div key={project.title} className="project-row">
+              <span className="project-index">{String(index + 1).padStart(2, "0")}</span>
+              <div className="project-content">
+                <h3 className="project-title">{project.title}</h3>
+                <p className="project-desc">{project.description}</p>
+              </div>
+              <span className="project-arrow">↗</span>
+            </div>
           ))}
         </div>
       </div>

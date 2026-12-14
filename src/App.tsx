@@ -3,6 +3,7 @@ import { Projects } from "./components/organisms/Projects";
 import { Experience } from "./components/organisms/Experience";
 import { Capabilities } from "./components/organisms/Capabilities";
 import { Contact } from "./components/organisms/Contact";
+import { Footer } from "./components/organisms/Footer";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
         <Capabilities />
       </main>
       <Contact />
+      <Footer />
     </>
   );
 }
